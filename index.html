@@ -1,303 +1,858 @@
-<!DOCTYPE html>
+<!doctype html>
+
 <html lang="cs">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JobAi - Získejte včasný přístup k AI kariérnímu parťákovi</title>
-  <meta name="description" content="JobAi je váš budoucí AI kariérní parťák pro české studenty. Najde ideální pracovní pozice, vytvoří personalizovaný průvodní dopis a ukáže vám váš Match Score. Přidejte se na waitlist.">
-  <meta name="robots" content="index, follow">
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="JobAi - AI kariérní parťák pro české studenty">
-  <meta property="og:description" content="Revoluce v hledání práce přichází. Přidejte se k prvním studentům na waitlistu a získejte doživotní slevu na prémiové funkce.">
-  <meta property="og:locale" content="cs_CZ">
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JobAi - AI kariérní parťák pro české studenty">
-  <meta name="twitter:description" content="Revoluce v hledání práce přichází. Přidejte se k prvním studentům na waitlistu.">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-
-  <!-- Google Fonts preconnect for performance -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <!-- Fonts — single consolidated request -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
-
-  <!-- Built Tailwind CSS (no CDN) -->
-  <link rel="stylesheet" href="/output.css">
-</head>
-<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
-
-<!-- Top Navigation -->
-<nav aria-label="Hlavní navigace" class="fixed top-0 left-0 w-full z-50 border-b border-outline-variant/30 bg-surface-container-lowest/90 backdrop-blur-md">
-  <div class="flex justify-between items-center w-full max-w-[1280px] mx-auto px-margin py-sm">
-    <a class="text-headline-md font-headline-md font-bold text-primary" href="#" aria-label="JobAi — domovská stránka">
-      JobAi
-    </a>
-    <div class="hidden md:flex gap-margin items-center">
-      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="#funkce">Co chystáme</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="#jak-to-funguje">Jak to bude fungovat</a>
-    </div>
-    <div class="flex gap-sm items-center">
-      <a class="bg-primary text-on-primary rounded-lg font-label-md text-label-md px-lg py-sm hover:opacity-90 hover:scale-[0.99] shadow-[0_4px_12px_rgba(104,76,182,0.25)] transition-all" href="#waitlist">
-        Přidat se do waitlistu
-      </a>
-    </div>
-  </div>
-</nav>
-
-<main id="main-content">
-
-  <!-- Hero Section -->
-  <section class="hero-gradient relative overflow-hidden pt-[80px]">
-    <div class="max-w-[1280px] mx-auto px-margin py-xl relative">
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
-        <div class="z-10 relative">
-
-          <!-- Launching Soon Badge -->
-          <div class="inline-flex items-center gap-xs px-sm py-xs bg-primary/10 rounded-full mb-md border border-primary/20">
-            <span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">rocket_launch</span>
-            <span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">Spouštíme již brzy</span>
-          </div>
-
-          <h1 class="font-display-xl text-on-background mb-md font-semibold">
-            Revoluce v hledání práce
-            <br>
-            <span class="text-primary relative inline-block font-extrabold">přichází.<svg class="absolute w-full h-3 -bottom-1 left-0 text-primary-fixed-dim opacity-50" preserveAspectRatio="none" viewBox="0 0 100 10" aria-hidden="true"><path d="M0 5 Q 50 10 100 0" fill="none" stroke="currentColor" stroke-width="4"/></svg></span>
-            <br>
-            Získejte náskok.
-          </h1>
-
-          <p class="text-body-lg font-body-lg text-on-surface-variant mb-lg max-w-lg">
-            Už žádné nekonečné hledání. JobAi je váš budoucí AI mentor, který za vás najde ideální pozice a připraví vás na úspěch.
-            <span class="font-bold text-on-surface">Přidejte se k dalším studentům na waitlistu.</span>
-          </p>
-
-          <!-- Waitlist Form -->
-          <div class="bg-surface-container-lowest p-base rounded-xl shadow-xl border border-outline-variant max-w-md" id="waitlist">
-            <form id="waitlist-form" class="flex flex-col sm:flex-row gap-xs p-xs" novalidate>
-              <label for="waitlist-email" class="sr-only">Váš e-mail</label>
-              <input
-                id="waitlist-email"
-                name="email"
-                type="email"
-                autocomplete="email"
-                required
-                placeholder="Tvůj e-mail"
-                class="flex-grow px-md py-sm rounded-lg border border-outline-variant/50 bg-surface-container-low text-body-md focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition-all"
-              >
-              <button
-                type="submit"
-                class="bg-primary text-on-primary rounded-lg font-label-md text-label-md px-lg py-sm hover:-translate-y-1 hover:shadow-lg transition-all whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
-              >
-                Chci včasný přístup
-              </button>
-            </form>
-            <!-- Form feedback message -->
-            <div id="form-message" class="hidden px-xs pb-xs" role="alert" aria-live="polite"></div>
-          </div>
-
-          <p class="text-label-sm font-label-sm text-on-surface-variant mt-sm px-xs">
-            * Buďte první, kdo dostane pozvánku do beta verze.
-          </p>
-        </div>
-
-        <!-- Hero Image -->
-        <div class="relative">
-          <div class="relative h-[450px] w-full rounded-2xl overflow-hidden border border-outline-variant shadow-2xl bg-surface-container-low">
-            <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
-              alt="Studenti spolupracují na notebooku"
-              class="w-full h-full object-cover"
-              loading="eager"
-              width="800"
-              height="450"
-            >
-            <!-- Beta Tag -->
-            <div class="absolute top-md right-md bg-inverse-surface text-on-primary-fixed px-sm py-xs rounded-lg text-label-sm font-bold shadow-lg flex items-center gap-xs">
-              <span class="material-symbols-outlined text-sm" aria-hidden="true">stars</span>
-              BETA ACCESS ONLY
-            </div>
-            <!-- Floating Match Score Card -->
-            <div class="absolute bottom-md left-md right-md glass-effect rounded-xl p-sm flex items-center gap-sm mx-md">
-              <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container flex-shrink-0">
-                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
-              </div>
-              <div>
-                <p class="text-label-md font-label-md text-on-background font-bold">Match Score: 95%</p>
-                <p class="text-label-sm font-label-sm text-on-surface-variant">Junior Data Analyst @ TechCorp</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Features Section -->
-  <section class="bg-inverse-surface py-xl relative overflow-hidden" id="funkce" aria-labelledby="features-heading">
-    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
-    <div class="max-w-[1280px] mx-auto px-margin relative z-10">
-      <div class="text-center mb-xl">
-        <h2 id="features-heading" class="text-headline-lg font-headline-lg text-on-primary mb-sm">Co s JobAi získáte jako první</h2>
-        <p class="text-body-lg font-body-lg text-surface-variant max-w-2xl mx-auto">Připravujeme nástroje, které změní způsob, jakým studenti hledají své první pracovní zkušenosti.</p>
-      </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
-
-        <!-- Feature Card 1 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
-          <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">search_insights</span>
-          </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">Inteligentní vyhledávání</h3>
-          <p class="text-body-md font-body-md text-surface-variant">AI prohledá trh a vybere jen ty nabídky, které skutečně odpovídají vašemu oboru a dovednostem.</p>
-        </div>
-
-        <!-- Feature Card 2 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
-          <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">mark_email_unread</span>
-          </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">AI generátor dopisů</h3>
-          <p class="text-body-md font-body-md text-surface-variant">Konec prázdných šablon. AI vytvoří personalizovaný průvodní dopis, který zaujme recruitory.</p>
-        </div>
-
-        <!-- Feature Card 3 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
-          <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">fact_check</span>
-          </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">Match Score 2.0</h3>
-          <p class="text-body-md font-body-md text-surface-variant">Okamžitě uvidíte, v čem vynikáte a na čem musíte zapracovat, abyste danou pozici získali.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Process Section -->
-  <section class="max-w-[1280px] mx-auto px-margin py-xl" id="jak-to-funguje" aria-labelledby="process-heading">
-    <div class="text-center mb-xl">
-      <h2 id="process-heading" class="text-headline-lg font-headline-lg text-on-background mb-sm">Jak to bude probíhat</h2>
-      <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto">Tři jednoduché kroky k vaší první kariérní výzvě.</p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-xl relative">
-      <div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-outline-variant/30 -translate-y-1/2 -z-10" aria-hidden="true"></div>
-
-      <!-- Step 1 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">1</div>
-        <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Vytvoření profilu</h3>
-        <p class="text-body-md font-body-md text-on-surface-variant">Vložíte své zkušenosti a naše AI okamžitě identifikuje vaše silné stránky.</p>
-      </div>
-
-      <!-- Step 2 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">2</div>
-        <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Výběr z doporučení</h3>
-        <p class="text-body-md font-body-md text-on-surface-variant">Budete dostávat jen ty nabídky, které mají prokazatelný smysl pro váš růst.</p>
-      </div>
-
-      <!-- Step 3 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">3</div>
-        <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Snadná aplikace</h3>
-        <p class="text-body-md font-body-md text-on-surface-variant">Jedním kliknutím odešlete perfektně vyladěnou přihlášku přímo do firem.</p>
-      </div>
-    </div>
-
-    <!-- Bottom CTA -->
-    <div class="mt-xl text-center bg-primary-container/10 border border-primary/20 rounded-2xl p-lg max-w-3xl mx-auto">
-      <h3 class="text-headline-md font-headline-md text-on-background mb-sm">Nenechte si utéct včasný přístup</h3>
-      <p class="text-body-md text-on-surface-variant mb-md">Prvních 500 registrovaných získá doživotní slevu na prémiové funkce.</p>
-      <a class="inline-flex items-center gap-xs bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md hover:scale-105 transition-all" href="#waitlist">
-        Chci být mezi prvními
-        <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_upward</span>
-      </a>
-    </div>
-  </section>
-
-</main>
-
-<!-- Footer -->
-<footer class="w-full border-t border-outline-variant bg-surface-container-low">
-  <div class="flex flex-col md:flex-row justify-between items-center w-full max-w-[1280px] mx-auto px-margin py-lg gap-sm">
-    <div class="text-headline-sm font-headline-md font-bold text-primary">
-      JobAi
-    </div>
-    <nav aria-label="Patičková navigace">
-      <ul class="flex flex-wrap gap-md justify-center list-none p-0 m-0">
-        <li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">O nás</a></li>
-        <li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Kontakt</a></li>
-        <li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Podmínky</a></li>
-        <li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">Ochrana údajů</a></li>
-      </ul>
-    </nav>
-    <div class="text-label-sm font-label-sm text-on-surface-variant">
-      &copy; <span id="copyright-year"></span> JobAi. Spouštíme již brzy pro české studenty.
-    </div>
-  </div>
-</footer>
-
-<script>
-  // Dynamic copyright year
-  document.getElementById('copyright-year').textContent = new Date().getFullYear();
-
-  // Waitlist form with user feedback
-  const form = document.getElementById('waitlist-form');
-  const messageEl = document.getElementById('form-message');
-  const submitBtn = form.querySelector('button[type="submit"]');
-  const emailInput = document.getElementById('waitlist-email');
-
-  function showMessage(text, isSuccess) {
-    messageEl.textContent = text;
-    messageEl.className = [
-      'px-xs pb-xs text-label-sm font-label-sm',
-      isSuccess ? 'text-tertiary' : 'text-error'
-    ].join(' ');
-    messageEl.setAttribute('role', 'alert');
-    messageEl.classList.remove('hidden');
-  }
-
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-
-    const email = emailInput.value.trim();
-
-    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-      showMessage('Zadejte prosím platnou e-mailovou adresu.', false);
-      emailInput.focus();
-      return;
-    }
-
-    // Disable form during submission
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Odesílám…';
-
-    // Simulate submission (replace with real API call when ready)
-    setTimeout(function () {
-      showMessage('Výborně! Přidali jsme vás na waitlist. Brzy se ozveme.', true);
-      emailInput.value = '';
-      submitBtn.textContent = 'Odesláno ✓';
-    }, 900);
-  });
-
-  // Clear message when user starts typing again
-  emailInput.addEventListener('input', function () {
-    messageEl.classList.add('hidden');
-    if (submitBtn.textContent !== 'Odesláno ✓') {
-      submitBtn.disabled = false;
-      submitBtn.textContent = 'Chci včasný přístup';
-    }
-  });
-</script>
-
-</body>
+        <head>
+                <meta charset="utf-8" />
+                <meta
+                        content="width=device-width, initial-scale=1.0"
+                        name="viewport"
+                />
+                <title>JobAi - Revoluce v hledání práce</title>
+                <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+                <link
+                        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                        rel="stylesheet"
+                />
+                <link href="https://fonts.googleapis.com" rel="preconnect" />
+                <link
+                        crossorigin=""
+                        href="https://fonts.gstatic.com"
+                        rel="preconnect"
+                />
+                <link
+                        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&amp;display=swap"
+                        rel="stylesheet"
+                />
+                <link
+                        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+                        rel="stylesheet"
+                />
+                <script id="tailwind-config">
+                        tailwind.config = {
+                                darkMode: "class",
+                                theme: {
+                                        extend: {
+                                                colors: {
+                                                        "error-container":
+                                                                "#ffdad6",
+                                                        "on-surface-variant":
+                                                                "#424655",
+                                                        tertiary: "#535b7a",
+                                                        "primary-fixed-dim":
+                                                                "#b2c5ff",
+                                                        "on-tertiary-fixed-variant":
+                                                                "#3d4663",
+                                                        "on-background":
+                                                                "#151c27",
+                                                        "on-primary-container":
+                                                                "#fffeff",
+                                                        outline: "#727687",
+                                                        "surface-container-low":
+                                                                "#f0f3ff",
+                                                        "surface-bright":
+                                                                "#f9f9ff",
+                                                        "on-error-container":
+                                                                "#93000a",
+                                                        background: "#f9f9ff",
+                                                        "surface-variant":
+                                                                "#dce2f3",
+                                                        "on-secondary-container":
+                                                                "#006f64",
+                                                        "secondary-fixed-dim":
+                                                                "#4bdcca",
+                                                        "primary-fixed":
+                                                                "#dae2ff",
+                                                        "secondary-container":
+                                                                "#6af5e3",
+                                                        "on-secondary-fixed-variant":
+                                                                "#005048",
+                                                        surface: "#f9f9ff",
+                                                        "on-primary": "#ffffff",
+                                                        "on-secondary-fixed":
+                                                                "#00201c",
+                                                        "on-primary-fixed-variant":
+                                                                "#003fa3",
+                                                        "surface-container-lowest":
+                                                                "#ffffff",
+                                                        "on-secondary":
+                                                                "#ffffff",
+                                                        "outline-variant":
+                                                                "#c2c6d8",
+                                                        "on-tertiary-fixed":
+                                                                "#111a35",
+                                                        "secondary-fixed":
+                                                                "#6df8e6",
+                                                        "surface-tint":
+                                                                "#0055d5",
+                                                        error: "#ba1a1a",
+                                                        "on-surface": "#151c27",
+                                                        "surface-container-high":
+                                                                "#e2e8f8",
+                                                        "on-tertiary-container":
+                                                                "#fffdff",
+                                                        "tertiary-container":
+                                                                "#6c7494",
+                                                        secondary: "#006a60",
+                                                        "surface-container-highest":
+                                                                "#dce2f3",
+                                                        "tertiary-fixed-dim":
+                                                                "#bdc5e9",
+                                                        "on-primary-fixed":
+                                                                "#001849",
+                                                        "on-error": "#ffffff",
+                                                        "primary-container":
+                                                                "#176bff",
+                                                        "tertiary-fixed":
+                                                                "#dce1ff",
+                                                        primary: "#0053d2",
+                                                        "on-tertiary":
+                                                                "#ffffff",
+                                                        "surface-container":
+                                                                "#e7eefe",
+                                                        "inverse-surface":
+                                                                "#2a313d",
+                                                        "inverse-primary":
+                                                                "#b2c5ff",
+                                                        "surface-dim":
+                                                                "#d3daea",
+                                                        "inverse-on-surface":
+                                                                "#ebf1ff",
+                                                },
+                                                borderRadius: {
+                                                        DEFAULT: "0.25rem",
+                                                        lg: "0.5rem",
+                                                        xl: "0.75rem",
+                                                        full: "9999px",
+                                                },
+                                                spacing: {
+                                                        xs: "4px",
+                                                        base: "8px",
+                                                        md: "24px",
+                                                        "margin-desktop":
+                                                                "40px",
+                                                        gutter: "24px",
+                                                        "margin-mobile": "16px",
+                                                        xl: "80px",
+                                                        lg: "48px",
+                                                        sm: "12px",
+                                                },
+                                                fontFamily: {
+                                                        "headline-md": [
+                                                                "Poppins",
+                                                        ],
+                                                        "display-lg": [
+                                                                "Poppins",
+                                                        ],
+                                                        "body-md": ["Poppins"],
+                                                        "headline-lg": [
+                                                                "Poppins",
+                                                        ],
+                                                        "body-lg": ["Poppins"],
+                                                        "label-md": ["Poppins"],
+                                                        "headline-lg-mobile": [
+                                                                "Poppins",
+                                                        ],
+                                                },
+                                                fontSize: {
+                                                        "headline-md": [
+                                                                "24px",
+                                                                {
+                                                                        lineHeight: "1.4",
+                                                                        fontWeight: "600",
+                                                                },
+                                                        ],
+                                                        "display-lg": [
+                                                                "48px",
+                                                                {
+                                                                        lineHeight: "1.2",
+                                                                        letterSpacing:
+                                                                                "-0.02em",
+                                                                        fontWeight: "700",
+                                                                },
+                                                        ],
+                                                        "body-md": [
+                                                                "16px",
+                                                                {
+                                                                        lineHeight: "1.5",
+                                                                        fontWeight: "400",
+                                                                },
+                                                        ],
+                                                        "headline-lg": [
+                                                                "32px",
+                                                                {
+                                                                        lineHeight: "1.3",
+                                                                        fontWeight: "700",
+                                                                },
+                                                        ],
+                                                        "body-lg": [
+                                                                "18px",
+                                                                {
+                                                                        lineHeight: "1.6",
+                                                                        fontWeight: "400",
+                                                                },
+                                                        ],
+                                                        "label-md": [
+                                                                "14px",
+                                                                {
+                                                                        lineHeight: "1.2",
+                                                                        fontWeight: "600",
+                                                                },
+                                                        ],
+                                                        "headline-lg-mobile": [
+                                                                "28px",
+                                                                {
+                                                                        lineHeight: "1.3",
+                                                                        fontWeight: "700",
+                                                                },
+                                                        ],
+                                                },
+                                        },
+                                },
+                        };
+                </script>
+                <style>
+                        .ambient-shadow {
+                                box-shadow: 0px 4px 20px rgba(10, 19, 46, 0.05);
+                        }
+                        .hover-lift:hover {
+                                transform: scale(1.02);
+                                box-shadow: 0px 8px 30px rgba(10, 19, 46, 0.1);
+                        }
+                </style>
+        </head>
+        <body
+                class="bg-background text-on-background font-body-md antialiased min-h-screen flex flex-col"
+        >
+                <!-- TopNavBar -->
+                <header
+                        class="bg-surface/80 dark:bg-surface-container-highest/80 backdrop-blur-md shadow-sm docked full-width top-0 sticky z-50"
+                >
+                        <div
+                                class="flex justify-between items-center w-full px-6 md:px-margin-desktop py-4 max-w-7xl mx-auto"
+                        >
+                                <div class="flex items-center gap-md">
+                                        <a
+                                                class="text-headline-md font-headline-md font-bold text-primary dark:text-primary-fixed-dim"
+                                                href="#"
+                                        >
+                                                <img
+                                                        alt="JobAi Logo"
+                                                        class="h-8 w-auto"
+                                                        src="https://lh3.googleusercontent.com/aida/ADBb0ujxj_KWeMIkZampnztYeXk5fQQoI6a0tNNyWx0JhXfSXXv9TjqndgJVvgmc8mGXOQRnDxL6_Ty8QqSmIyX5SswPfTrqVTFkeXq3od0UQdpgEgao0nwxyfn9EijWGJ157GxjLqjwiW7GAxvHf-ar138PEJ9iUkvYn2hH_TtwkPVKYNl0IISkhI66eZNkqvUYw_9a_fPV4JIhbLCjrwTrKNYlxaTCvhhDmN4rqh0lsq8LbYztwrkDsPofXIbJnpsCfohSz2Caul4w0g"
+                                                />
+                                        </a>
+                                </div>
+                                <nav class="hidden md:flex gap-lg items-center">
+                                        <a
+                                                class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer active:scale-95"
+                                                href="#functions"
+                                                >Functions</a
+                                        >
+                                        <a
+                                                class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer active:scale-95"
+                                                href="#how-it-works"
+                                                >How it works</a
+                                        >
+                                        <a
+                                                class="font-label-md text-label-md text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim transition-colors cursor-pointer active:scale-95"
+                                                href="#faq"
+                                                >FAQ</a
+                                        >
+                                </nav>
+                                <div class="flex items-center gap-base">
+                                        <a
+                                                class="hidden md:flex font-label-md text-label-md text-on-surface-variant bg-surface-container-lowest border border-outline-variant px-md py-sm rounded-lg hover:bg-surface-container-low transition-colors cursor-pointer active:scale-95"
+                                                href="#"
+                                        >
+                                                Přihlásit se
+                                        </a>
+                                        <a
+                                                class="font-label-md text-label-md text-on-primary bg-primary px-md py-sm rounded-lg hover:scale-[1.02] transition-transform duration-200 cursor-pointer active:scale-95"
+                                                href="#waitlist"
+                                        >
+                                                Přidat se do waitlistu
+                                        </a>
+                                </div>
+                        </div>
+                </header>
+                <!-- Main Content Canvas -->
+                <main class="flex-grow">
+                        <!-- Hero Section -->
+                        <section
+                                class="relative pt-xl pb-xl md:pt-[120px] md:pb-[100px] overflow-hidden"
+                        >
+                                <div
+                                        class="max-w-7xl mx-auto px-6 md:px-margin-desktop grid md:grid-cols-2 gap-xl items-center relative z-10"
+                                >
+                                        <div class="max-w-2xl">
+                                                <div
+                                                        class="inline-flex items-center gap-sm bg-secondary/10 px-sm py-xs rounded-full mb-md"
+                                                >
+                                                        <span
+                                                                class="material-symbols-outlined text-secondary"
+                                                                style="
+                                                                        font-variation-settings: &quot;FILL&quot;
+                                                                                1;
+                                                                        font-size: 16px;
+                                                                "
+                                                                >auto_awesome</span
+                                                        >
+                                                        <span
+                                                                class="font-label-md text-label-md text-secondary"
+                                                                >AI Kariérní
+                                                                Mentor</span
+                                                        >
+                                                </div>
+                                                <h1
+                                                        class="font-display-lg text-display-lg text-on-background mb-md"
+                                                >
+                                                        Revoluce v hledání práce
+                                                        přichází.
+                                                        <span
+                                                                class="text-primary"
+                                                                >Získejte
+                                                                náskok.</span
+                                                        >
+                                                </h1>
+                                                <p
+                                                        class="font-body-lg text-body-lg text-on-surface-variant mb-lg max-w-xl"
+                                                >
+                                                        JobAi spojuje sílu umělé
+                                                        inteligence s vaším
+                                                        potenciálem. Najděte
+                                                        práci, která vám
+                                                        skutečně sedne, nechte
+                                                        si napsat motivační
+                                                        dopis na míru a
+                                                        připravte se na pohovor
+                                                        jako profesionál.
+                                                </p>
+                                                <div
+                                                        class="bg-surface-container-lowest rounded-xl p-xs ambient-shadow inline-flex w-full max-w-md items-center border border-outline-variant focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-all"
+                                                        id="waitlist"
+                                                >
+                                                        <span
+                                                                class="material-symbols-outlined text-outline ml-sm mr-xs"
+                                                                >mail</span
+                                                        >
+                                                        <input
+                                                                class="flex-grow bg-transparent border-none focus:ring-0 font-body-md text-on-background placeholder:text-outline-variant py-sm px-xs outline-none"
+                                                                placeholder="Váš školní e-mail (např. @cvut.cz)"
+                                                                required=""
+                                                                type="email"
+                                                        />
+                                                        <button
+                                                                class="bg-primary text-on-primary font-label-md text-label-md px-md py-sm rounded-lg hover:scale-[1.02] transition-transform duration-200 whitespace-nowrap"
+                                                        >
+                                                                Chci včasný
+                                                                přístup
+                                                        </button>
+                                                </div>
+                                                <p
+                                                        class="font-label-md text-label-md text-outline mt-sm flex items-center gap-xs"
+                                                >
+                                                        <span
+                                                                class="material-symbols-outlined"
+                                                                style="
+                                                                        font-size: 16px;
+                                                                "
+                                                                >bolt</span
+                                                        >
+                                                        Přístup pro prvních 500
+                                                        studentů zdarma
+                                                </p>
+                                        </div>
+                                        <div class="relative hidden md:block">
+                                                <!-- Decorative glowing orb -->
+                                                <div
+                                                        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-primary/20 rounded-full blur-[80px] -z-10"
+                                                ></div>
+                                                <!-- Abstract Hero Visual (Simulating a UI dashboard/match card) -->
+                                                <div
+                                                        class="bg-surface-container-lowest rounded-[24px] p-md ambient-shadow border border-outline-variant/30 relative z-10 transform rotate-[-2deg] hover-lift transition-all duration-300"
+                                                >
+                                                        <div
+                                                                class="flex items-center justify-between mb-md pb-sm border-b border-outline-variant/50"
+                                                        >
+                                                                <div
+                                                                        class="flex items-center gap-sm"
+                                                                >
+                                                                        <div
+                                                                                class="w-10 h-10 bg-secondary/10 rounded-lg flex items-center justify-center"
+                                                                        >
+                                                                                <span
+                                                                                        class="material-symbols-outlined text-secondary"
+                                                                                        >work</span
+                                                                                >
+                                                                        </div>
+                                                                        <div>
+                                                                                <h3
+                                                                                        class="font-headline-md text-label-md font-bold text-on-background"
+                                                                                >
+                                                                                        UX/UI
+                                                                                        Designer
+                                                                                        Junior
+                                                                                </h3>
+                                                                                <p
+                                                                                        class="font-body-md text-label-md text-on-surface-variant"
+                                                                                >
+                                                                                        TechStart
+                                                                                        Praha
+                                                                                        •
+                                                                                        Remote
+                                                                                </p>
+                                                                        </div>
+                                                                </div>
+                                                                <div
+                                                                        class="bg-secondary/10 px-sm py-xs rounded-full flex items-center gap-xs"
+                                                                >
+                                                                        <span
+                                                                                class="material-symbols-outlined text-secondary"
+                                                                                style="
+                                                                                        font-size: 16px;
+                                                                                        font-variation-settings: &quot;FILL&quot;
+                                                                                                1;
+                                                                                "
+                                                                                >target</span
+                                                                        >
+                                                                        <span
+                                                                                class="font-label-md text-label-md text-secondary"
+                                                                                >94%
+                                                                                Match</span
+                                                                        >
+                                                                </div>
+                                                        </div>
+                                                        <div
+                                                                class="space-y-sm mb-md"
+                                                        >
+                                                                <div
+                                                                        class="flex items-center gap-sm text-on-surface-variant"
+                                                                >
+                                                                        <span
+                                                                                class="material-symbols-outlined text-primary"
+                                                                                style="
+                                                                                        font-size: 18px;
+                                                                                "
+                                                                                >check_circle</span
+                                                                        >
+                                                                        <span
+                                                                                class="font-body-md text-body-md"
+                                                                                >Znalost
+                                                                                Figma
+                                                                                &amp;
+                                                                                Prototyping</span
+                                                                        >
+                                                                </div>
+                                                                <div
+                                                                        class="flex items-center gap-sm text-on-surface-variant"
+                                                                >
+                                                                        <span
+                                                                                class="material-symbols-outlined text-primary"
+                                                                                style="
+                                                                                        font-size: 18px;
+                                                                                "
+                                                                                >check_circle</span
+                                                                        >
+                                                                        <span
+                                                                                class="font-body-md text-body-md"
+                                                                                >Zkušenost
+                                                                                z
+                                                                                VŠ
+                                                                                projektů</span
+                                                                        >
+                                                                </div>
+                                                        </div>
+                                                        <div
+                                                                class="bg-surface-container-low rounded-lg p-sm flex items-start gap-sm"
+                                                        >
+                                                                <span
+                                                                        class="material-symbols-outlined text-secondary mt-xs"
+                                                                        style="
+                                                                                font-size: 20px;
+                                                                        "
+                                                                        >smart_toy</span
+                                                                >
+                                                                <p
+                                                                        class="font-body-md text-label-md text-on-surface-variant italic"
+                                                                >
+                                                                        "Tato
+                                                                        pozice
+                                                                        skvěle
+                                                                        odpovídá
+                                                                        vašemu
+                                                                        portfoliu
+                                                                        ze
+                                                                        semestrální
+                                                                        práce.
+                                                                        AI
+                                                                        vygenerovalo
+                                                                        návrh
+                                                                        průvodního
+                                                                        dopisu."
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                                <!-- Floating Element -->
+                                                <div
+                                                        class="absolute -bottom-lg -left-lg bg-surface-container-lowest rounded-xl p-sm ambient-shadow border border-outline-variant/30 flex items-center gap-sm z-20 transform rotate-[3deg] hover-lift transition-all duration-300"
+                                                >
+                                                        <div
+                                                                class="w-8 h-8 bg-primary/10 rounded-full flex items-center justify-center"
+                                                        >
+                                                                <span
+                                                                        class="material-symbols-outlined text-primary"
+                                                                        style="
+                                                                                font-size: 16px;
+                                                                        "
+                                                                        >mail</span
+                                                                >
+                                                        </div>
+                                                        <div>
+                                                                <p
+                                                                        class="font-label-md text-label-md text-on-background"
+                                                                >
+                                                                        Motivační
+                                                                        dopis
+                                                                </p>
+                                                                <p
+                                                                        class="font-body-md text-xs text-secondary"
+                                                                >
+                                                                        Vygenerováno
+                                                                        úspěšně
+                                                                </p>
+                                                        </div>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+                        <!-- Features Section (Bento Grid Style) -->
+                        <section
+                                class="py-xl bg-surface-container-low"
+                                id="functions"
+                        >
+                                <div
+                                        class="max-w-7xl mx-auto px-6 md:px-margin-desktop"
+                                >
+                                        <div class="text-center mb-xl">
+                                                <h2
+                                                        class="font-headline-lg text-headline-lg text-on-background mb-sm"
+                                                >
+                                                        Proč zvolit JobAi?
+                                                </h2>
+                                                <p
+                                                        class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+                                                >
+                                                        Využíváme nejnovější AI
+                                                        modely, abychom
+                                                        zjednodušili a zrychlili
+                                                        vaši cestu k vysněné
+                                                        kariéře.
+                                                </p>
+                                        </div>
+                                        <div
+                                                class="grid md:grid-cols-3 gap-gutter"
+                                        >
+                                                <!-- Feature 1 -->
+                                                <div
+                                                        class="bg-surface-container-lowest rounded-[12px] p-md ambient-shadow hover-lift transition-all duration-300 border border-outline-variant/20 flex flex-col"
+                                                >
+                                                        <div
+                                                                class="w-12 h-12 bg-primary/10 rounded-lg flex items-center justify-center mb-md"
+                                                        >
+                                                                <span
+                                                                        class="material-symbols-outlined text-primary"
+                                                                        style="
+                                                                                font-size: 24px;
+                                                                        "
+                                                                        >search_insights</span
+                                                                >
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                Inteligentní
+                                                                vyhledávání
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant flex-grow"
+                                                        >
+                                                                Zapomeňte na
+                                                                nekonečné
+                                                                scrollování
+                                                                nevhodných
+                                                                nabídek. Naše AI
+                                                                analyzuje váš
+                                                                profil,
+                                                                dovednosti a
+                                                                preference, aby
+                                                                vám nabídla
+                                                                pouze pozice,
+                                                                které vám
+                                                                skutečně sednou.
+                                                        </p>
+                                                </div>
+                                                <!-- Feature 2 -->
+                                                <div
+                                                        class="bg-surface-container-lowest rounded-[12px] p-md ambient-shadow hover-lift transition-all duration-300 border border-outline-variant/20 flex flex-col relative overflow-hidden"
+                                                >
+                                                        <div
+                                                                class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-bl-full -z-10"
+                                                        ></div>
+                                                        <div
+                                                                class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-md"
+                                                        >
+                                                                <span
+                                                                        class="material-symbols-outlined text-secondary"
+                                                                        style="
+                                                                                font-size: 24px;
+                                                                        "
+                                                                        >edit_document</span
+                                                                >
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                AI generátor
+                                                                dopisů
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant flex-grow"
+                                                        >
+                                                                Konec prázdného
+                                                                papíru.
+                                                                Vygenerujte si
+                                                                na míru šitý,
+                                                                profesionální
+                                                                průvodní dopis
+                                                                pro konkrétní
+                                                                pozici jedním
+                                                                kliknutím, na
+                                                                základě vašeho
+                                                                CV a požadavků
+                                                                firmy.
+                                                        </p>
+                                                </div>
+                                                <!-- Feature 3 -->
+                                                <div
+                                                        class="bg-surface-container-lowest rounded-[12px] p-md ambient-shadow hover-lift transition-all duration-300 border border-outline-variant/20 flex flex-col"
+                                                >
+                                                        <div
+                                                                class="w-12 h-12 bg-tertiary-container/20 rounded-lg flex items-center justify-center mb-md"
+                                                        >
+                                                                <span
+                                                                        class="material-symbols-outlined text-tertiary"
+                                                                        style="
+                                                                                font-size: 24px;
+                                                                        "
+                                                                        >speed</span
+                                                                >
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                Match Score 2.0
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant flex-grow"
+                                                        >
+                                                                Okamžitě
+                                                                zjistěte, jak
+                                                                dobře se hodíte
+                                                                na danou pozici.
+                                                                Získejte
+                                                                detailní rozbor
+                                                                toho, co vám
+                                                                chybí, a tipy,
+                                                                jak tyto
+                                                                nedostatky
+                                                                rychle doplnit
+                                                                před pohovorem.
+                                                        </p>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+                        <!-- Process Section -->
+                        <section class="py-xl" id="how-it-works">
+                                <div
+                                        class="max-w-7xl mx-auto px-6 md:px-margin-desktop"
+                                >
+                                        <div class="text-center mb-xl">
+                                                <h2
+                                                        class="font-headline-lg text-headline-lg text-on-background mb-sm"
+                                                >
+                                                        Jak to bude probíhat
+                                                </h2>
+                                                <p
+                                                        class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto"
+                                                >
+                                                        Tři jednoduché kroky k
+                                                        vaší nové kariéře.
+                                                </p>
+                                        </div>
+                                        <div
+                                                class="flex flex-col md:flex-row justify-between items-start gap-lg relative"
+                                        >
+                                                <!-- Connecting Line (Desktop) -->
+                                                <div
+                                                        class="hidden md:block absolute top-[40px] left-[10%] right-[10%] h-[2px] bg-outline-variant/30 -z-10"
+                                                ></div>
+                                                <!-- Step 1 -->
+                                                <div
+                                                        class="flex-1 flex flex-col items-center text-center relative"
+                                                >
+                                                        <div
+                                                                class="w-20 h-20 bg-surface-container-lowest rounded-full border-4 border-background flex items-center justify-center ambient-shadow mb-md relative z-10 text-primary font-headline-md text-headline-md"
+                                                        >
+                                                                1
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                Vytvoříte si
+                                                                profil
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant"
+                                                        >
+                                                                Nahrajete své
+                                                                CV, LinkedIn
+                                                                nebo ručně
+                                                                zadáte své
+                                                                dovednosti a
+                                                                studijní obor.
+                                                        </p>
+                                                </div>
+                                                <!-- Step 2 -->
+                                                <div
+                                                        class="flex-1 flex flex-col items-center text-center relative"
+                                                >
+                                                        <div
+                                                                class="w-20 h-20 bg-primary text-on-primary rounded-full border-4 border-background flex items-center justify-center ambient-shadow mb-md relative z-10 font-headline-md text-headline-md"
+                                                        >
+                                                                2
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                AI pracuje za
+                                                                vás
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant"
+                                                        >
+                                                                Náš systém
+                                                                neustále skenuje
+                                                                trh a přináší
+                                                                vám nabídky s
+                                                                nejvyšším Match
+                                                                Score.
+                                                        </p>
+                                                </div>
+                                                <!-- Step 3 -->
+                                                <div
+                                                        class="flex-1 flex flex-col items-center text-center relative"
+                                                >
+                                                        <div
+                                                                class="w-20 h-20 bg-surface-container-lowest rounded-full border-4 border-background flex items-center justify-center ambient-shadow mb-md relative z-10 text-primary font-headline-md text-headline-md"
+                                                        >
+                                                                3
+                                                        </div>
+                                                        <h3
+                                                                class="font-headline-md text-[20px] leading-[1.4] font-semibold text-on-background mb-sm"
+                                                        >
+                                                                Snadné podání
+                                                        </h3>
+                                                        <p
+                                                                class="font-body-md text-body-md text-on-surface-variant"
+                                                        >
+                                                                S AI
+                                                                vygenerovaným
+                                                                dopisem a
+                                                                přípravou na
+                                                                pohovor se
+                                                                přihlásíte
+                                                                sebevědomě.
+                                                        </p>
+                                                </div>
+                                        </div>
+                                </div>
+                        </section>
+                        <!-- Final CTA Section (Glassmorphism inspired) -->
+                        <section class="py-xl mb-xl px-6 md:px-margin-desktop">
+                                <div
+                                        class="max-w-5xl mx-auto bg-primary rounded-[24px] p-xl text-center relative overflow-hidden shadow-[0_20px_40px_rgba(0,83,210,0.2)]"
+                                >
+                                        <!-- Decorative background elements -->
+                                        <div
+                                                class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/4"
+                                        ></div>
+                                        <div
+                                                class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/20 rounded-full blur-3xl translate-y-1/2 -translate-x-1/4"
+                                        ></div>
+                                        <div class="relative z-10">
+                                                <h2
+                                                        class="font-headline-lg text-headline-lg text-on-primary mb-md"
+                                                >
+                                                        Buďte mezi prvními, kdo
+                                                        změní pravidla hry.
+                                                </h2>
+                                                <p
+                                                        class="font-body-lg text-body-lg text-on-primary/80 mb-lg max-w-2xl mx-auto"
+                                                >
+                                                        Připojte se k čekací
+                                                        listině ještě dnes.
+                                                        Prvních 500 uživatelů
+                                                        získá prémiové AI funkce
+                                                        navždy zdarma.
+                                                </p>
+                                                <a
+                                                        class="inline-block bg-surface-container-lowest text-primary font-label-md text-label-md px-lg py-sm rounded-lg hover:scale-[1.05] transition-transform duration-200 cursor-pointer shadow-lg"
+                                                        href="#waitlist"
+                                                >
+                                                        Zapsat se na waitlist
+                                                </a>
+                                        </div>
+                                </div>
+                        </section>
+                </main>
+                <!-- Footer -->
+                <footer
+                        class="bg-surface-container-lowest dark:bg-surface-container-highest border-t border-outline-variant dark:border-on-surface-variant mt-auto"
+                >
+                        <div
+                                class="flex flex-col md:flex-row justify-between items-center w-full px-6 md:px-margin-desktop py-xl max-w-7xl mx-auto gap-md"
+                        >
+                                <div
+                                        class="text-headline-md font-headline-md font-bold text-on-surface dark:text-surface-bright"
+                                >
+                                        JobAi
+                                </div>
+                                <div
+                                        class="flex flex-wrap justify-center gap-md font-body-md text-body-md"
+                                >
+                                        <a
+                                                class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:underline transition-all cursor-pointer"
+                                                href="#"
+                                                >Ochrana osobních údajů</a
+                                        >
+                                        <a
+                                                class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:underline transition-all cursor-pointer"
+                                                href="#"
+                                                >Obchodní podmínky</a
+                                        >
+                                        <a
+                                                class="text-on-surface-variant dark:text-outline-variant hover:text-primary dark:hover:text-primary-fixed-dim hover:underline transition-all cursor-pointer"
+                                                href="#"
+                                                >Kontakt</a
+                                        >
+                                </div>
+                                <div
+                                        class="font-body-md text-body-md text-on-surface-variant dark:text-outline-variant"
+                                >
+                                        © 2024 JobAi. Všechna práva vyhrazena.
+                                </div>
+                        </div>
+                </footer>
+        </body>
 </html>
