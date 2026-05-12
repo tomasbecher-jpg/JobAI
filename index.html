@@ -3,21 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JobAI.cz – Najdi práci, která ti sedí</title>
-  <meta name="description" content="JobAI.cz ti najde ty nejlepší nabídky, připraví tě na pohovor a pohlídá tvoje přihlášky. AI platforma pro studenty a absolventy v Česku.">
+  <title>JobAI.cz – Získejte včasný přístup k AI kariérnímu parťákovi</title>
+  <meta name="description" content="JobAI.cz je váš budoucí AI kariérní parťák pro české studenty. Najde ideální pracovní pozice, vytvoří personalizovaný průvodní dopis a ukáže vám Match Score. Přidejte se na waitlist.">
   <meta name="robots" content="index, follow">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JobAI.cz – Najdi práci, která ti sedí">
-  <meta property="og:description" content="AI, která ti pomůže najít vhodné nabídky, napsat přihlášky a hlídat vše přehledně na jednom místě.">
+  <meta property="og:title" content="JobAI.cz – AI kariérní parťák pro české studenty">
+  <meta property="og:description" content="Přidejte se k prvním studentům na waitlistu a získejte doživotní slevu na prémiové funkce.">
   <meta property="og:locale" content="cs_CZ">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="JobAI.cz – AI kariérní parťák pro české studenty">
+  <meta name="twitter:description" content="Spouštíme již brzy. Přidejte se na waitlist.">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/output.css">
 </head>
-<body class="font-sans antialiased">
+<body class="font-sans antialiased bg-bg text-text-main">
 
 <!-- ═══════════════════════════════════════════════════
      NAV
@@ -25,26 +27,18 @@
 <header class="fixed top-0 left-0 w-full z-50 bg-white/95 backdrop-blur border-b border-gray-100">
   <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between gap-6">
 
-    <!-- Logo -->
     <a href="#" class="flex-shrink-0" aria-label="JobAI.cz – domů">
-      <img src="/images/logo-full.jpg" alt="JobAI.cz" class="h-10 w-auto">
+      <img src="/images/logo-full.jpg" alt="JobAI.cz" class="h-9 w-auto">
     </a>
 
-    <!-- Nav links -->
     <nav aria-label="Hlavní navigace" class="hidden md:flex items-center gap-7 text-sm font-medium text-text-muted">
-      <a href="#jak-to-funguje" class="hover:text-navy transition-colors">Jak to funguje</a>
-      <a href="#funkce" class="hover:text-navy transition-colors">Funkce</a>
-      <a href="#pro-firmy" class="hover:text-navy transition-colors">Pro firmy</a>
-      <a href="#blog" class="hover:text-navy transition-colors">Blog</a>
+      <a href="#funkce" class="hover:text-navy transition-colors">Co chystáme</a>
+      <a href="#jak-to-funguje" class="hover:text-navy transition-colors">Jak to bude fungovat</a>
     </nav>
 
-    <!-- CTA -->
-    <div class="flex items-center gap-3">
-      <a href="#" class="hidden md:inline text-sm font-medium text-text-muted hover:text-navy transition-colors">Přihlásit se</a>
-      <a href="#zacit" class="inline-flex items-center gap-1.5 bg-blue text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-blue/90 shadow-btn transition-all">
-        Vyzkoušet zdarma
-      </a>
-    </div>
+    <a href="#waitlist" class="inline-flex items-center gap-1.5 bg-blue text-white text-sm font-semibold px-5 py-2.5 rounded-full shadow-btn hover:bg-blue/90 transition-all">
+      Přidat se do waitlistu
+    </a>
   </div>
 </header>
 
@@ -57,101 +51,85 @@
   <div class="max-w-6xl mx-auto px-6">
     <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
 
-      <!-- Left: Copy -->
+      <!-- Left: Copy + Form -->
       <div>
-        <div class="inline-flex items-center gap-2 bg-light-blue text-blue text-xs font-semibold px-3 py-1.5 rounded-full mb-6">
-          <span class="material-symbols-outlined text-base" style="font-variation-settings:'FILL' 1;" aria-hidden="true">auto_awesome</span>
-          AI platforma pro české studenty
+        <!-- Badge -->
+        <div class="inline-flex items-center gap-2 bg-light-blue text-blue text-xs font-semibold px-3 py-1.5 rounded-full mb-6 border border-blue/20">
+          <span class="material-symbols-outlined text-base" style="font-variation-settings:'FILL' 1;" aria-hidden="true">rocket_launch</span>
+          Spouštíme již brzy
         </div>
 
         <h1 class="text-4xl sm:text-5xl font-extrabold text-navy leading-tight mb-3">
-          Najdi práci,<br>která sedne tobě.
+          Revoluce v hledání práce
+          <br>
+          <span class="text-blue relative inline-block">
+            přichází.
+            <svg class="absolute w-full h-2.5 -bottom-1 left-0 text-teal opacity-60" preserveAspectRatio="none" viewBox="0 0 100 10" aria-hidden="true">
+              <path d="M0 5 Q 50 10 100 0" fill="none" stroke="currentColor" stroke-width="4"/>
+            </svg>
+          </span>
+          <br>
+          Získejte náskok.
         </h1>
-        <h2 class="text-4xl sm:text-5xl font-extrabold text-blue leading-tight mb-6">
-          S pomocí AI.
-        </h2>
 
-        <p class="text-text-muted text-lg leading-relaxed mb-8 max-w-md">
-          JobAI.cz ti najde ty nejlepší nabídky, připraví tě na pohovor a pohlídá tvoje přihlášky.
+        <p class="text-text-muted text-lg leading-relaxed mb-8 max-w-lg">
+          Už žádné nekonečné hledání. JobAI.cz je váš budoucí AI mentor, který za vás najde ideální pozice a připraví vás na úspěch.
+          <span class="font-semibold text-text-main">Přidejte se k dalším studentům na waitlistu.</span>
         </p>
 
-        <div class="flex flex-wrap gap-3">
-          <a href="#zacit" class="inline-flex items-center gap-2 bg-blue text-white font-semibold px-6 py-3 rounded-full shadow-btn hover:bg-blue/90 hover:-translate-y-0.5 transition-all">
-            Začít zdarma
-            <span class="material-symbols-outlined text-lg" aria-hidden="true">arrow_forward</span>
-          </a>
-          <a href="#jak-to-funguje" class="inline-flex items-center gap-2 bg-white text-navy font-semibold px-6 py-3 rounded-full border border-gray-200 hover:border-blue/40 hover:bg-light-blue transition-all">
-            Zobrazit ukázku
-          </a>
+        <!-- Waitlist Form -->
+        <div class="bg-white rounded-2xl shadow-card border border-gray-100 p-3 max-w-md" id="waitlist">
+          <form id="waitlist-form" class="flex flex-col sm:flex-row gap-2" novalidate>
+            <label for="waitlist-email" class="sr-only">Tvůj e-mail</label>
+            <input
+              id="waitlist-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              required
+              placeholder="Tvůj e-mail"
+              class="flex-grow px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-blue/20 focus:border-blue outline-none transition-all bg-bg"
+            >
+            <button
+              type="submit"
+              class="flex-shrink-0 bg-blue text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-btn hover:bg-blue/90 transition-all disabled:opacity-60 whitespace-nowrap"
+            >
+              Chci včasný přístup
+            </button>
+          </form>
+          <div id="form-message" class="hidden mt-2 px-1 text-sm" role="alert" aria-live="polite"></div>
         </div>
 
-        <!-- Trust micro-stats -->
-        <div class="mt-10 flex flex-wrap gap-6 text-sm text-text-muted">
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-teal text-base" style="font-variation-settings:'FILL' 1;" aria-hidden="true">check_circle</span>
-            Zdarma pro studenty
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-teal text-base" style="font-variation-settings:'FILL' 1;" aria-hidden="true">check_circle</span>
-            Bez registrace kreditní karty
-          </div>
-        </div>
+        <p class="mt-3 text-xs text-text-muted px-1">* Buďte první, kdo dostane pozvánku do beta verze.</p>
       </div>
 
-      <!-- Right: Robot + Floating UI Cards -->
+      <!-- Right: Hero image + floating card -->
       <div class="relative flex justify-center lg:justify-end">
-        <!-- Robot illustration -->
-        <div class="relative w-72 h-72 sm:w-80 sm:h-80">
-          <div class="absolute inset-0 rounded-full bg-light-blue/60"></div>
-          <img src="/images/robot.jpg" alt="JobAI robot asistent" class="relative w-full h-full object-contain drop-shadow-xl">
-        </div>
-
-        <!-- Floating card: Doporučené nabídky -->
-        <div class="absolute top-0 -right-4 sm:right-0 w-56 bg-white rounded-2xl shadow-float p-4 border border-gray-100">
-          <p class="text-xs font-semibold text-text-muted mb-3 uppercase tracking-wide">Doporučené nabídky</p>
-          <ul class="space-y-2.5">
-            <li class="flex items-start justify-between gap-2">
-              <div>
-                <p class="text-xs font-semibold text-navy leading-tight">Marketingový specialista</p>
-                <p class="text-[11px] text-text-muted">Praha · Hybrid</p>
-              </div>
-              <span class="flex-shrink-0 text-[11px] font-bold text-teal bg-teal/10 px-2 py-0.5 rounded-full">82 %</span>
-            </li>
-            <li class="flex items-start justify-between gap-2">
-              <div>
-                <p class="text-xs font-semibold text-navy leading-tight">UX Designér</p>
-                <p class="text-[11px] text-text-muted">Brno · Remote</p>
-              </div>
-              <span class="flex-shrink-0 text-[11px] font-bold text-blue bg-blue/10 px-2 py-0.5 rounded-full">75 %</span>
-            </li>
-            <li class="flex items-start justify-between gap-2">
-              <div>
-                <p class="text-xs font-semibold text-navy leading-tight">Produktový analytik</p>
-                <p class="text-[11px] text-text-muted">Praha · Hybrid</p>
-              </div>
-              <span class="flex-shrink-0 text-[11px] font-bold text-blue bg-blue/10 px-2 py-0.5 rounded-full">71 %</span>
-            </li>
-          </ul>
-          <a href="#" class="mt-3 block text-[11px] font-semibold text-blue hover:underline">Zobrazit více nabídek →</a>
-        </div>
-
-        <!-- Floating card: Moje přihlášky -->
-        <div class="absolute bottom-4 -left-2 sm:left-0 w-52 bg-white rounded-2xl shadow-float p-4 border border-gray-100">
-          <p class="text-xs font-semibold text-text-muted mb-3 uppercase tracking-wide">Moje přihlášky</p>
-          <ul class="space-y-2.5">
-            <li class="flex items-center justify-between gap-2">
-              <p class="text-xs font-medium text-navy truncate">Marketingový specialista</p>
-              <span class="flex-shrink-0 text-[10px] font-semibold badge-green px-2 py-0.5 rounded-full">Dokončeno</span>
-            </li>
-            <li class="flex items-center justify-between gap-2">
-              <p class="text-xs font-medium text-navy truncate">UX Designér</p>
-              <span class="flex-shrink-0 text-[10px] font-semibold badge-blue px-2 py-0.5 rounded-full">Pohovor</span>
-            </li>
-            <li class="flex items-center justify-between gap-2">
-              <p class="text-xs font-medium text-navy truncate">Produktový analytik</p>
-              <span class="flex-shrink-0 text-[10px] font-semibold badge-orange px-2 py-0.5 rounded-full">Čeká</span>
-            </li>
-          </ul>
+        <div class="relative w-full max-w-md rounded-2xl overflow-hidden border border-gray-200 shadow-float">
+          <img
+            src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80"
+            alt="Studenti spolupracují na notebooku"
+            class="w-full h-72 sm:h-80 object-cover"
+            loading="eager"
+            width="800"
+            height="450"
+          >
+          <!-- Badge overlay -->
+          <div class="absolute top-4 right-4 bg-navy text-white px-3 py-1.5 rounded-lg text-xs font-bold shadow-lg flex items-center gap-1.5">
+            <span class="material-symbols-outlined text-sm text-teal" aria-hidden="true">stars</span>
+            BETA ACCESS ONLY
+          </div>
+          <!-- Match score card -->
+          <div class="absolute bottom-4 left-4 right-4 bg-white/90 backdrop-blur rounded-xl px-4 py-3 flex items-center gap-3 shadow-card border border-white/60">
+            <div class="w-9 h-9 rounded-full bg-light-blue flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-blue text-base" style="font-variation-settings:'FILL' 1;" aria-hidden="true">check_circle</span>
+            </div>
+            <div>
+              <p class="text-sm font-bold text-navy">Match Score: 95 %</p>
+              <p class="text-xs text-text-muted">Junior Data Analyst @ TechCorp</p>
+            </div>
+            <span class="ml-auto text-xs font-bold text-teal bg-teal/10 px-2.5 py-1 rounded-full">95 %</span>
+          </div>
         </div>
       </div>
 
@@ -160,165 +138,43 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════
-     FEATURE STRIP
+     FEATURES — Co chystáme
 ═══════════════════════════════════════════════════ -->
-<section class="bg-white border-y border-gray-100 py-10">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="grid grid-cols-1 sm:grid-cols-3 gap-8 text-center">
-      <div class="flex flex-col items-center gap-3">
-        <div class="w-12 h-12 rounded-2xl bg-light-blue flex items-center justify-center">
-          <span class="material-symbols-outlined text-blue text-2xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">hub</span>
-        </div>
-        <div>
-          <p class="font-semibold text-navy">Chytré párování s nabídkami</p>
-          <p class="text-sm text-text-muted mt-1">AI najde pozice, které ti opravdu sedí.</p>
-        </div>
-      </div>
-      <div class="flex flex-col items-center gap-3">
-        <div class="w-12 h-12 rounded-2xl bg-teal/10 flex items-center justify-center">
-          <span class="material-symbols-outlined text-teal text-2xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">psychology</span>
-        </div>
-        <div>
-          <p class="font-semibold text-navy">Připraveno na pohovor s AI pomocníkem</p>
-          <p class="text-sm text-text-muted mt-1">Personalizované přihlášky a tipy na pohovor.</p>
-        </div>
-      </div>
-      <div class="flex flex-col items-center gap-3">
-        <div class="w-12 h-12 rounded-2xl bg-light-blue flex items-center justify-center">
-          <span class="material-symbols-outlined text-blue text-2xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">fact_check</span>
-        </div>
-        <div>
-          <p class="font-semibold text-navy">Přehled přihlášek na jednom místě</p>
-          <p class="text-sm text-text-muted mt-1">Sleduj status každé žádosti v reálném čase.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="bg-navy py-20 relative overflow-hidden" id="funkce" aria-labelledby="features-heading">
+  <!-- Decorative blur -->
+  <div class="absolute top-0 right-0 w-96 h-96 bg-blue/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
 
-<!-- ═══════════════════════════════════════════════════
-     TRUST / UNIVERSITIES
-═══════════════════════════════════════════════════ -->
-<section class="bg-bg py-10">
-  <div class="max-w-6xl mx-auto px-6 text-center">
-    <p class="text-sm font-semibold text-text-muted mb-6 uppercase tracking-wider">Důvěřují nám studenti z předních škol</p>
-    <div class="flex flex-wrap items-center justify-center gap-8 sm:gap-12 opacity-60">
-      <span class="text-xl font-bold text-navy tracking-tight">🎓 ČVUT</span>
-      <span class="text-xl font-bold text-navy tracking-tight">VŠE</span>
-      <span class="text-xl font-bold text-navy tracking-tight">MUNI</span>
-      <span class="text-xl font-bold text-navy tracking-tight">VUT Brno</span>
-      <span class="text-xl font-bold text-navy tracking-tight">UP Olomouc</span>
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════
-     HOW IT WORKS
-═══════════════════════════════════════════════════ -->
-<section class="bg-white py-20" id="jak-to-funguje" aria-labelledby="how-heading">
-  <div class="max-w-6xl mx-auto px-6">
+  <div class="max-w-6xl mx-auto px-6 relative z-10">
     <div class="text-center mb-14">
-      <span class="inline-block text-blue text-sm font-semibold uppercase tracking-widest mb-3">Jak to funguje</span>
-      <h2 id="how-heading" class="text-3xl sm:text-4xl font-bold text-navy">Čtyři kroky k vysněné práci</h2>
-      <p class="mt-4 text-text-muted max-w-xl mx-auto">Jednoduchý proces, který šetří čas a zvyšuje tvoje šance na úspěch.</p>
+      <span class="inline-block text-teal text-sm font-semibold uppercase tracking-widest mb-3">Připravujeme pro vás</span>
+      <h2 id="features-heading" class="text-3xl sm:text-4xl font-bold text-white">Co s JobAI.cz získáte jako první</h2>
+      <p class="mt-4 text-white/60 max-w-xl mx-auto">Připravujeme nástroje, které změní způsob, jakým studenti hledají své první pracovní zkušenosti.</p>
     </div>
 
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-
-      <div class="relative bg-bg rounded-2xl p-6 border border-gray-100">
-        <div class="w-10 h-10 rounded-xl bg-blue text-white flex items-center justify-center font-bold text-lg mb-4">1</div>
-        <h3 class="font-semibold text-navy mb-2">Nahraješ CV</h3>
-        <p class="text-sm text-text-muted">Jednoduše vložíš své CV a AI analyzuje tvoje dovednosti a zkušenosti.</p>
-        <!-- connector -->
-        <div class="hidden lg:block absolute top-10 -right-3 w-6 h-0.5 bg-blue/30 z-10"></div>
-      </div>
-
-      <div class="relative bg-bg rounded-2xl p-6 border border-gray-100">
-        <div class="w-10 h-10 rounded-xl bg-blue text-white flex items-center justify-center font-bold text-lg mb-4">2</div>
-        <h3 class="font-semibold text-navy mb-2">JobAI najde nabídky</h3>
-        <p class="text-sm text-text-muted">AI prohledá tisíce pracovních pozic a vybere jen ty, které ti opravdu sedí.</p>
-        <div class="hidden lg:block absolute top-10 -right-3 w-6 h-0.5 bg-blue/30 z-10"></div>
-      </div>
-
-      <div class="relative bg-bg rounded-2xl p-6 border border-gray-100">
-        <div class="w-10 h-10 rounded-xl bg-blue text-white flex items-center justify-center font-bold text-lg mb-4">3</div>
-        <h3 class="font-semibold text-navy mb-2">Vygeneruje přihlášku</h3>
-        <p class="text-sm text-text-muted">AI vytvoří personalizovaný průvodní dopis přesně pro danou pozici a firmu.</p>
-        <div class="hidden lg:block absolute top-10 -right-3 w-6 h-0.5 bg-blue/30 z-10"></div>
-      </div>
-
-      <div class="bg-bg rounded-2xl p-6 border border-gray-100">
-        <div class="w-10 h-10 rounded-xl bg-teal text-white flex items-center justify-center font-bold text-lg mb-4">4</div>
-        <h3 class="font-semibold text-navy mb-2">Sleduješ průběh</h3>
-        <p class="text-sm text-text-muted">Přehledný tracker hlídá všechny tvoje žádosti a připomíná follow-upy.</p>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- ═══════════════════════════════════════════════════
-     BENEFITS
-═══════════════════════════════════════════════════ -->
-<section class="bg-navy py-20" id="funkce" aria-labelledby="benefits-heading">
-  <div class="max-w-6xl mx-auto px-6">
-    <div class="text-center mb-14">
-      <span class="inline-block text-teal text-sm font-semibold uppercase tracking-widest mb-3">Proč JobAI.cz</span>
-      <h2 id="benefits-heading" class="text-3xl sm:text-4xl font-bold text-white">Vše, co potřebuješ k úspěchu</h2>
-      <p class="mt-4 text-white/60 max-w-xl mx-auto">Navrženo speciálně pro české studenty a absolventy.</p>
-    </div>
-
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
 
       <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors group">
         <div class="w-11 h-11 rounded-xl bg-blue/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-          <span class="material-symbols-outlined text-blue text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">search</span>
+          <span class="material-symbols-outlined text-blue text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">search_insights</span>
         </div>
-        <h3 class="font-semibold text-white mb-2">Relevantní nabídky podle profilu</h3>
-        <p class="text-sm text-white/60">Žádné zbytečné scrollování — jen pozice, které dávají smysl pro tvoji kariéru.</p>
+        <h3 class="font-semibold text-white mb-2">Inteligentní vyhledávání</h3>
+        <p class="text-sm text-white/60">AI prohledá trh a vybere jen ty nabídky, které skutečně odpovídají vašemu oboru a dovednostem.</p>
       </div>
 
       <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors group">
         <div class="w-11 h-11 rounded-xl bg-teal/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-          <span class="material-symbols-outlined text-teal text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">description</span>
+          <span class="material-symbols-outlined text-teal text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">mark_email_unread</span>
         </div>
-        <h3 class="font-semibold text-white mb-2">Personalizované přihlášky</h3>
-        <p class="text-sm text-white/60">AI napíše průvodní dopis přesně pro každou firmu. Žádné kopírování šablon.</p>
+        <h3 class="font-semibold text-white mb-2">AI generátor dopisů</h3>
+        <p class="text-sm text-white/60">Konec prázdných šablon. AI vytvoří personalizovaný průvodní dopis, který zaujme recruitory.</p>
       </div>
 
       <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors group">
         <div class="w-11 h-11 rounded-xl bg-blue/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-          <span class="material-symbols-outlined text-blue text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">analytics</span>
+          <span class="material-symbols-outlined text-blue text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">fact_check</span>
         </div>
-        <h3 class="font-semibold text-white mb-2">Match Score pro rychlejší rozhodnutí</h3>
-        <p class="text-sm text-white/60">Okamžitě víš, jak moc ti daná pozice sedí a kde se vyplatí zabrat.</p>
-      </div>
-
-      <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors group">
-        <div class="w-11 h-11 rounded-xl bg-teal/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-          <span class="material-symbols-outlined text-teal text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">task_alt</span>
-        </div>
-        <h3 class="font-semibold text-white mb-2">Přehledný tracker žádostí</h3>
-        <p class="text-sm text-white/60">Všechny tvoje přihlášky na jednom místě — nikdy nezapomeneš na follow-up.</p>
-      </div>
-
-      <div class="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/10 transition-colors group">
-        <div class="w-11 h-11 rounded-xl bg-blue/20 flex items-center justify-center mb-4 group-hover:scale-110 transition-transform">
-          <span class="material-symbols-outlined text-blue text-xl" style="font-variation-settings:'FILL' 1;" aria-hidden="true">notifications_active</span>
-        </div>
-        <h3 class="font-semibold text-white mb-2">Připomínky na follow-up</h3>
-        <p class="text-sm text-white/60">Dostaneš upozornění, kdy je správný čas napsat recruiterovi znovu.</p>
-      </div>
-
-      <div class="bg-gradient-to-br from-blue to-teal rounded-2xl p-6 flex flex-col justify-between">
-        <div>
-          <p class="text-white font-bold text-lg mb-2">Navrženo pro český trh.</p>
-          <p class="text-white/80 text-sm">Pro studenty a absolventy. Rychlé, přehledné a jednoduché.</p>
-        </div>
-        <a href="#zacit" class="mt-6 inline-flex items-center gap-2 bg-white text-blue font-semibold text-sm px-5 py-2.5 rounded-full hover:bg-light-blue transition-colors self-start">
-          Začít zdarma
-          <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_forward</span>
-        </a>
+        <h3 class="font-semibold text-white mb-2">Match Score 2.0</h3>
+        <p class="text-sm text-white/60">Okamžitě uvidíte, v čem vynikáte a na čem musíte zapracovat, abyste danou pozici získali.</p>
       </div>
 
     </div>
@@ -326,37 +182,48 @@
 </section>
 
 <!-- ═══════════════════════════════════════════════════
-     WAITLIST / CTA
+     HOW IT WORKS — Jak to bude fungovat
 ═══════════════════════════════════════════════════ -->
-<section class="bg-bg py-20" id="zacit" aria-labelledby="cta-heading">
-  <div class="max-w-2xl mx-auto px-6 text-center">
-    <span class="inline-block text-blue text-sm font-semibold uppercase tracking-widest mb-3">Včasný přístup</span>
-    <h2 id="cta-heading" class="text-3xl sm:text-4xl font-bold text-navy mb-4">Začni hledat práci dnes</h2>
-    <p class="text-text-muted mb-8">Přidej se na waitlist. Prvních 500 registrovaných získá doživotní slevu na prémiové funkce.</p>
-
-    <div class="bg-white rounded-2xl shadow-card border border-gray-100 p-3 max-w-md mx-auto">
-      <form id="waitlist-form" class="flex flex-col sm:flex-row gap-2" novalidate>
-        <label for="waitlist-email" class="sr-only">Tvůj e-mail</label>
-        <input
-          id="waitlist-email"
-          name="email"
-          type="email"
-          autocomplete="email"
-          required
-          placeholder="tvuj@email.cz"
-          class="flex-grow px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:ring-2 focus:ring-blue/20 focus:border-blue outline-none transition-all bg-bg"
-        >
-        <button
-          type="submit"
-          class="flex-shrink-0 bg-blue text-white text-sm font-semibold px-6 py-2.5 rounded-xl hover:bg-blue/90 shadow-btn transition-all disabled:opacity-60"
-        >
-          Chci přístup
-        </button>
-      </form>
-      <div id="form-message" class="hidden mt-2 px-1 text-sm" role="alert" aria-live="polite"></div>
+<section class="bg-white py-20" id="jak-to-funguje" aria-labelledby="process-heading">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-14">
+      <span class="inline-block text-blue text-sm font-semibold uppercase tracking-widest mb-3">Proces</span>
+      <h2 id="process-heading" class="text-3xl sm:text-4xl font-bold text-navy">Jak to bude probíhat</h2>
+      <p class="mt-4 text-text-muted max-w-xl mx-auto">Tři jednoduché kroky k vaší první kariérní výzvě.</p>
     </div>
 
-    <p class="mt-4 text-xs text-text-muted">* Buďte první, kdo dostane pozvánku do beta verze. Bez spamu.</p>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative">
+      <!-- Connector line -->
+      <div class="hidden md:block absolute top-10 left-[calc(16.67%+20px)] right-[calc(16.67%+20px)] h-0.5 bg-blue/20" aria-hidden="true"></div>
+
+      <div class="flex flex-col items-center text-center bg-bg rounded-2xl p-8 border border-gray-100 shadow-card relative">
+        <div class="w-14 h-14 rounded-2xl bg-blue text-white flex items-center justify-center text-xl font-bold mb-5 shadow-btn">1</div>
+        <h3 class="font-semibold text-navy mb-2">Vytvoření profilu</h3>
+        <p class="text-sm text-text-muted">Vložíte své zkušenosti a naše AI okamžitě identifikuje vaše silné stránky.</p>
+      </div>
+
+      <div class="flex flex-col items-center text-center bg-bg rounded-2xl p-8 border border-gray-100 shadow-card relative">
+        <div class="w-14 h-14 rounded-2xl bg-blue text-white flex items-center justify-center text-xl font-bold mb-5 shadow-btn">2</div>
+        <h3 class="font-semibold text-navy mb-2">Výběr z doporučení</h3>
+        <p class="text-sm text-text-muted">Budete dostávat jen ty nabídky, které mají prokazatelný smysl pro váš růst.</p>
+      </div>
+
+      <div class="flex flex-col items-center text-center bg-bg rounded-2xl p-8 border border-gray-100 shadow-card relative">
+        <div class="w-14 h-14 rounded-2xl bg-teal text-white flex items-center justify-center text-xl font-bold mb-5 shadow-btn">3</div>
+        <h3 class="font-semibold text-navy mb-2">Snadná aplikace</h3>
+        <p class="text-sm text-text-muted">Jedním kliknutím odešlete perfektně vyladěnou přihlášku přímo do firem.</p>
+      </div>
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="mt-14 text-center bg-light-blue border border-blue/20 rounded-2xl p-10 max-w-3xl mx-auto">
+      <h3 class="text-xl font-bold text-navy mb-2">Nenechte si utéct včasný přístup</h3>
+      <p class="text-text-muted text-sm mb-6">Prvních 500 registrovaných získá doživotní slevu na prémiové funkce.</p>
+      <a href="#waitlist" class="inline-flex items-center gap-2 bg-blue text-white font-semibold px-6 py-3 rounded-full shadow-btn hover:bg-blue/90 hover:-translate-y-0.5 transition-all">
+        Chci být mezi prvními
+        <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_upward</span>
+      </a>
+    </div>
   </div>
 </section>
 
@@ -365,49 +232,22 @@
 <!-- ═══════════════════════════════════════════════════
      FOOTER
 ═══════════════════════════════════════════════════ -->
-<footer class="bg-navy py-12">
+<footer class="bg-navy py-10">
   <div class="max-w-6xl mx-auto px-6">
-    <div class="flex flex-col md:flex-row justify-between items-start gap-8 mb-10">
-
-      <!-- Brand -->
-      <div class="max-w-xs">
-        <div class="mb-3">
-          <img src="/images/logo-full.jpg" alt="JobAI.cz" class="h-9 w-auto brightness-0 invert">
-        </div>
-        <p class="text-white/50 text-sm leading-relaxed">Chytrý AI pomocník, který zjednodušuje hledání práce pro studenty a absolventy v Česku.</p>
-      </div>
-
-      <!-- Links -->
-      <div class="grid grid-cols-2 sm:grid-cols-3 gap-8 text-sm">
-        <div>
-          <p class="text-white font-semibold mb-3">Produkt</p>
-          <ul class="space-y-2">
-            <li><a href="#jak-to-funguje" class="text-white/50 hover:text-white transition-colors">Jak to funguje</a></li>
-            <li><a href="#funkce" class="text-white/50 hover:text-white transition-colors">Funkce</a></li>
-            <li><a href="#zacit" class="text-white/50 hover:text-white transition-colors">Ceny</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="text-white font-semibold mb-3">Firma</p>
-          <ul class="space-y-2">
-            <li><a href="#" class="text-white/50 hover:text-white transition-colors">O nás</a></li>
-            <li><a href="#" class="text-white/50 hover:text-white transition-colors">Blog</a></li>
-            <li><a href="#" class="text-white/50 hover:text-white transition-colors">Kontakt</a></li>
-          </ul>
-        </div>
-        <div>
-          <p class="text-white font-semibold mb-3">Právní</p>
-          <ul class="space-y-2">
-            <li><a href="#" class="text-white/50 hover:text-white transition-colors">Podmínky</a></li>
-            <li><a href="#" class="text-white/50 hover:text-white transition-colors">Ochrana údajů</a></li>
-          </ul>
-        </div>
-      </div>
+    <div class="flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
+      <img src="/images/logo-full.jpg" alt="JobAI.cz" class="h-8 w-auto brightness-0 invert">
+      <nav aria-label="Patičková navigace">
+        <ul class="flex flex-wrap gap-6 justify-center list-none p-0 m-0">
+          <li><a href="#" class="text-sm text-white/50 hover:text-white transition-colors">O nás</a></li>
+          <li><a href="#" class="text-sm text-white/50 hover:text-white transition-colors">Kontakt</a></li>
+          <li><a href="#" class="text-sm text-white/50 hover:text-white transition-colors">Podmínky</a></li>
+          <li><a href="#" class="text-sm text-white/50 hover:text-white transition-colors">Ochrana údajů</a></li>
+        </ul>
+      </nav>
+      <p class="text-sm text-white/40">&copy; <span id="copyright-year"></span> JobAI.cz</p>
     </div>
-
-    <div class="border-t border-white/10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-2">
-      <p class="text-white/40 text-sm">&copy; <span id="copyright-year"></span> JobAI.cz — Chytrá cesta k lepší práci.</p>
-      <p class="text-white/30 text-xs">Navrženo pro české studenty a absolventy.</p>
+    <div class="border-t border-white/10 pt-6 text-center">
+      <p class="text-xs text-white/30">Spouštíme již brzy pro české studenty a absolventy.</p>
     </div>
   </div>
 </footer>
@@ -437,7 +277,7 @@
     btn.disabled = true;
     btn.textContent = 'Odesílám…';
     setTimeout(function() {
-      showMsg('Výborně! Jste na waitlistu. Brzy se ozveme.', true);
+      showMsg('Výborně! Přidali jsme vás na waitlist. Brzy se ozveme.', true);
       emailInput.value = '';
       btn.textContent = 'Odesláno ✓';
     }, 900);
@@ -447,7 +287,7 @@
     msgEl.classList.add('hidden');
     if (btn.textContent !== 'Odesláno ✓') {
       btn.disabled = false;
-      btn.textContent = 'Chci přístup';
+      btn.textContent = 'Chci včasný přístup';
     }
   });
 </script>
