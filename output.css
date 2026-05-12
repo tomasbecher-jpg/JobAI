@@ -777,8 +777,8 @@ input:where([type='file']):focus {
   position: relative;
 }
 
-.-bottom-1 {
-  bottom: -0.25rem;
+.bottom-0 {
+  bottom: 0px;
 }
 
 .bottom-md {
@@ -867,10 +867,6 @@ input:where([type='file']):focus {
   margin-top: 32px;
 }
 
-.inline-block {
-  display: inline-block;
-}
-
 .flex {
   display: flex;
 }
@@ -899,20 +895,24 @@ input:where([type='file']):focus {
   height: 4rem;
 }
 
-.h-3 {
-  height: 0.75rem;
+.h-8 {
+  height: 2rem;
 }
 
 .h-\[2px\] {
   height: 2px;
 }
 
-.h-\[450px\] {
-  height: 450px;
+.h-\[300px\] {
+  height: 300px;
 }
 
-.h-\[500px\] {
-  height: 500px;
+.h-\[400px\] {
+  height: 400px;
+}
+
+.h-\[450px\] {
+  height: 450px;
 }
 
 .h-full {
@@ -931,8 +931,16 @@ input:where([type='file']):focus {
   width: 4rem;
 }
 
-.w-\[500px\] {
-  width: 500px;
+.w-\[300px\] {
+  width: 300px;
+}
+
+.w-\[400px\] {
+  width: 400px;
+}
+
+.w-auto {
+  width: auto;
 }
 
 .w-full {
@@ -967,6 +975,11 @@ input:where([type='file']):focus {
   flex-grow: 1;
 }
 
+.-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
 .-translate-y-1\/2 {
   --tw-translate-y: -50%;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
@@ -974,6 +987,11 @@ input:where([type='file']):focus {
 
 .translate-x-1\/2 {
   --tw-translate-x: 50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.translate-y-1\/2 {
+  --tw-translate-y: 50%;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
@@ -1067,82 +1085,103 @@ input:where([type='file']):focus {
 
 .border-outline-variant {
   --tw-border-opacity: 1;
-  border-color: rgb(177 177 192 / var(--tw-border-opacity, 1));
+  border-color: rgb(209 213 219 / var(--tw-border-opacity, 1));
 }
 
-.border-outline-variant\/30 {
-  border-color: rgb(177 177 192 / 0.3);
+.border-outline-variant\/40 {
+  border-color: rgb(209 213 219 / 0.4);
 }
 
 .border-outline-variant\/50 {
-  border-color: rgb(177 177 192 / 0.5);
+  border-color: rgb(209 213 219 / 0.5);
+}
+
+.border-outline-variant\/60 {
+  border-color: rgb(209 213 219 / 0.6);
 }
 
 .border-primary\/20 {
-  border-color: rgb(104 76 182 / 0.2);
+  border-color: rgb(17 118 191 / 0.2);
 }
 
-.border-surface-variant\/10 {
-  border-color: rgb(226 225 242 / 0.1);
+.border-tertiary\/25 {
+  border-color: rgb(13 187 170 / 0.25);
+}
+
+.border-white\/10 {
+  border-color: rgb(255 255 255 / 0.1);
 }
 
 .bg-background {
   --tw-bg-opacity: 1;
-  background-color: rgb(251 248 255 / var(--tw-bg-opacity, 1));
+  background-color: rgb(242 244 247 / var(--tw-bg-opacity, 1));
 }
 
 .bg-inverse-surface {
   --tw-bg-opacity: 1;
-  background-color: rgb(13 14 20 / var(--tw-bg-opacity, 1));
+  background-color: rgb(10 19 46 / var(--tw-bg-opacity, 1));
 }
 
-.bg-outline-variant\/30 {
-  background-color: rgb(177 177 192 / 0.3);
+.bg-outline-variant\/50 {
+  background-color: rgb(209 213 219 / 0.5);
 }
 
 .bg-primary {
   --tw-bg-opacity: 1;
-  background-color: rgb(104 76 182 / var(--tw-bg-opacity, 1));
-}
-
-.bg-primary-container {
-  --tw-bg-opacity: 1;
-  background-color: rgb(165 137 248 / var(--tw-bg-opacity, 1));
-}
-
-.bg-primary-container\/10 {
-  background-color: rgb(165 137 248 / 0.1);
+  background-color: rgb(17 118 191 / var(--tw-bg-opacity, 1));
 }
 
 .bg-primary\/10 {
-  background-color: rgb(104 76 182 / 0.1);
+  background-color: rgb(17 118 191 / 0.1);
 }
 
 .bg-primary\/20 {
-  background-color: rgb(104 76 182 / 0.2);
-}
-
-.bg-surface {
-  --tw-bg-opacity: 1;
-  background-color: rgb(251 248 255 / var(--tw-bg-opacity, 1));
-}
-
-.bg-surface-container-highest\/5 {
-  background-color: rgb(226 225 242 / 0.05);
+  background-color: rgb(17 118 191 / 0.2);
 }
 
 .bg-surface-container-low {
   --tw-bg-opacity: 1;
-  background-color: rgb(244 242 254 / var(--tw-bg-opacity, 1));
+  background-color: rgb(242 244 247 / var(--tw-bg-opacity, 1));
 }
 
-.bg-surface-container-lowest {
+.bg-tertiary {
+  --tw-bg-opacity: 1;
+  background-color: rgb(13 187 170 / var(--tw-bg-opacity, 1));
+}
+
+.bg-tertiary\/10 {
+  background-color: rgb(13 187 170 / 0.1);
+}
+
+.bg-tertiary\/20 {
+  background-color: rgb(13 187 170 / 0.2);
+}
+
+.bg-white {
   --tw-bg-opacity: 1;
   background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1));
 }
 
-.bg-surface-container-lowest\/90 {
+.bg-white\/5 {
+  background-color: rgb(255 255 255 / 0.05);
+}
+
+.bg-white\/90 {
   background-color: rgb(255 255 255 / 0.9);
+}
+
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops));
+}
+
+.from-primary\/10 {
+  --tw-gradient-from: rgb(17 118 191 / 0.1) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(17 118 191 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
+.to-tertiary\/10 {
+  --tw-gradient-to: rgb(13 187 170 / 0.1) var(--tw-gradient-to-position);
 }
 
 .object-cover {
@@ -1232,31 +1271,36 @@ input:where([type='file']):focus {
 }
 
 .font-body-lg {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-body-md {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-display-xl {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-headline-lg {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-headline-md {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-label-md {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
 }
 
 .font-label-sm {
-  font-family: Montserrat, sans-serif;
+  font-family: Poppins, sans-serif;
+}
+
+.text-4xl {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
 }
 
 .text-body-lg {
@@ -1278,12 +1322,6 @@ input:where([type='file']):focus {
 .text-headline-md {
   font-size: 1.25rem;
   line-height: 1.4;
-  font-weight: 600;
-}
-
-.text-headline-sm {
-  font-size: 1rem;
-  line-height: 1.5;
   font-weight: 600;
 }
 
@@ -1312,6 +1350,10 @@ input:where([type='file']):focus {
   font-weight: 800;
 }
 
+.font-medium {
+  font-weight: 500;
+}
+
 .font-semibold {
   font-weight: 600;
 }
@@ -1320,63 +1362,56 @@ input:where([type='file']):focus {
   text-transform: uppercase;
 }
 
+.leading-tight {
+  line-height: 1.25;
+}
+
 .tracking-wider {
   letter-spacing: 0.05em;
 }
 
 .text-error {
   --tw-text-opacity: 1;
-  color: rgb(168 54 75 / var(--tw-text-opacity, 1));
+  color: rgb(220 38 38 / var(--tw-text-opacity, 1));
 }
 
 .text-on-background {
   --tw-text-opacity: 1;
-  color: rgb(48 50 62 / var(--tw-text-opacity, 1));
+  color: rgb(10 19 46 / var(--tw-text-opacity, 1));
 }
 
 .text-on-primary {
   --tw-text-opacity: 1;
-  color: rgb(253 247 255 / var(--tw-text-opacity, 1));
-}
-
-.text-on-primary-container {
-  --tw-text-opacity: 1;
-  color: rgb(35 0 98 / var(--tw-text-opacity, 1));
-}
-
-.text-on-primary-fixed {
-  --tw-text-opacity: 1;
-  color: rgb(0 0 0 / var(--tw-text-opacity, 1));
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 .text-on-surface {
   --tw-text-opacity: 1;
-  color: rgb(48 50 62 / var(--tw-text-opacity, 1));
+  color: rgb(10 19 46 / var(--tw-text-opacity, 1));
 }
 
 .text-on-surface-variant {
   --tw-text-opacity: 1;
-  color: rgb(93 94 108 / var(--tw-text-opacity, 1));
+  color: rgb(107 114 128 / var(--tw-text-opacity, 1));
 }
 
 .text-primary {
   --tw-text-opacity: 1;
-  color: rgb(104 76 182 / var(--tw-text-opacity, 1));
-}
-
-.text-primary-fixed-dim {
-  --tw-text-opacity: 1;
-  color: rgb(152 124 234 / var(--tw-text-opacity, 1));
-}
-
-.text-surface-variant {
-  --tw-text-opacity: 1;
-  color: rgb(226 225 242 / var(--tw-text-opacity, 1));
+  color: rgb(17 118 191 / var(--tw-text-opacity, 1));
 }
 
 .text-tertiary {
   --tw-text-opacity: 1;
-  color: rgb(0 109 75 / var(--tw-text-opacity, 1));
+  color: rgb(13 187 170 / var(--tw-text-opacity, 1));
+}
+
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
+}
+
+.text-white\/60 {
+  color: rgb(255 255 255 / 0.6);
 }
 
 .antialiased {
@@ -1384,19 +1419,9 @@ input:where([type='file']):focus {
   -moz-osx-font-smoothing: grayscale;
 }
 
-.opacity-50 {
-  opacity: 0.5;
-}
-
 .shadow-2xl {
   --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
   --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-}
-
-.shadow-\[0_4px_12px_rgba\(104\2c 76\2c 182\2c 0\.25\)\] {
-  --tw-shadow: 0 4px 12px rgba(104,76,182,0.25);
-  --tw-shadow-colored: 0 4px 12px var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
@@ -1412,24 +1437,32 @@ input:where([type='file']):focus {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-.shadow-xl {
-  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
-  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
-}
-
 .outline-none {
   outline: 2px solid transparent;
   outline-offset: 2px;
 }
 
-.blur-\[120px\] {
-  --tw-blur: blur(120px);
+.blur {
+  --tw-blur: blur(8px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.blur-\[100px\] {
+  --tw-blur: blur(100px);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+.blur-\[80px\] {
+  --tw-blur: blur(80px);
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
 .backdrop-blur-md {
   --tw-backdrop-blur: blur(12px);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+.backdrop-filter {
   backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
 }
 
@@ -1462,8 +1495,8 @@ input:where([type='file']):focus {
   background: radial-gradient(circle at 50% 50%, rgba(0, 104, 95, 0.05) 0%, rgba(248, 249, 255, 1) 70%);
 }
 
-.hover\:-translate-y-1:hover {
-  --tw-translate-y: -0.25rem;
+.hover\:-translate-y-0\.5:hover {
+  --tw-translate-y: -0.125rem;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
@@ -1479,17 +1512,18 @@ input:where([type='file']):focus {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
-.hover\:bg-surface-container-highest\/10:hover {
-  background-color: rgb(226 225 242 / 0.1);
+.hover\:bg-primary-dim:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(14 97 163 / var(--tw-bg-opacity, 1));
+}
+
+.hover\:bg-white\/10:hover {
+  background-color: rgb(255 255 255 / 0.1);
 }
 
 .hover\:text-primary:hover {
   --tw-text-opacity: 1;
-  color: rgb(104 76 182 / var(--tw-text-opacity, 1));
-}
-
-.hover\:opacity-90:hover {
-  opacity: 0.9;
+  color: rgb(17 118 191 / var(--tw-text-opacity, 1));
 }
 
 .hover\:shadow-lg:hover {
@@ -1500,7 +1534,7 @@ input:where([type='file']):focus {
 
 .focus\:border-primary:focus {
   --tw-border-opacity: 1;
-  border-color: rgb(104 76 182 / var(--tw-border-opacity, 1));
+  border-color: rgb(17 118 191 / var(--tw-border-opacity, 1));
 }
 
 .focus\:ring-2:focus {
@@ -1510,7 +1544,7 @@ input:where([type='file']):focus {
 }
 
 .focus\:ring-primary\/30:focus {
-  --tw-ring-color: rgb(104 76 182 / 0.3);
+  --tw-ring-color: rgb(17 118 191 / 0.3);
 }
 
 .disabled\:cursor-not-allowed:disabled {
@@ -1548,6 +1582,11 @@ input:where([type='file']):focus {
 
   .md\:flex-row {
     flex-direction: row;
+  }
+
+  .md\:text-5xl {
+    font-size: 3rem;
+    line-height: 1;
   }
 }
 

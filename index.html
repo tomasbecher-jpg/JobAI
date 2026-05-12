@@ -3,48 +3,72 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>JobAi - Získejte včasný přístup k AI kariérnímu parťákovi</title>
-  <meta name="description" content="JobAi je váš budoucí AI kariérní parťák pro české studenty. Najde ideální pracovní pozice, vytvoří personalizovaný průvodní dopis a ukáže vám váš Match Score. Přidejte se na waitlist.">
+  <title>JobAI.cz - Získejte včasný přístup k AI kariérnímu parťákovi</title>
+  <meta name="description" content="JobAI.cz je váš AI kariérní parťák pro české studenty. Najde ideální pracovní pozice, vytvoří personalizovaný průvodní dopis a ukáže vám váš Match Score. Přidejte se na waitlist.">
   <meta name="robots" content="index, follow">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="JobAi - AI kariérní parťák pro české studenty">
+  <meta property="og:title" content="JobAI.cz - AI kariérní parťák pro české studenty">
   <meta property="og:description" content="Revoluce v hledání práce přichází. Přidejte se k prvním studentům na waitlistu a získejte doživotní slevu na prémiové funkce.">
   <meta property="og:locale" content="cs_CZ">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="JobAi - AI kariérní parťák pro české studenty">
+  <meta name="twitter:title" content="JobAI.cz - AI kariérní parťák pro české studenty">
   <meta name="twitter:description" content="Revoluce v hledání práce přichází. Přidejte se k prvním studentům na waitlistu.">
 
   <!-- Favicon -->
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" href="/logo.png">
 
-  <!-- Google Fonts preconnect for performance -->
+  <!-- Google Fonts preconnect -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <!-- Fonts — single consolidated request -->
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
+  <!-- Poppins + Material Symbols -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap" rel="stylesheet">
 
-  <!-- Built Tailwind CSS (no CDN) -->
+  <!-- Built Tailwind CSS -->
   <link rel="stylesheet" href="/output.css">
+
+  <style>
+    .hero-gradient {
+      background: radial-gradient(ellipse at 60% 0%, rgba(13,187,170,0.12) 0%, rgba(17,118,191,0.08) 40%, rgba(242,244,247,1) 70%);
+    }
+    .brand-gradient-text {
+      background: linear-gradient(90deg, #1176BF 0%, #0DBBAA 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .glass-effect {
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.6);
+    }
+    .teal-glow {
+      box-shadow: 0 4px 24px rgba(13,187,170,0.25);
+    }
+    .blue-glow {
+      box-shadow: 0 4px 24px rgba(17,118,191,0.3);
+    }
+  </style>
 </head>
 <body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden">
 
 <!-- Top Navigation -->
-<nav aria-label="Hlavní navigace" class="fixed top-0 left-0 w-full z-50 border-b border-outline-variant/30 bg-surface-container-lowest/90 backdrop-blur-md">
+<nav aria-label="Hlavní navigace" class="fixed top-0 left-0 w-full z-50 border-b border-outline-variant/40 bg-white/90 backdrop-blur-md">
   <div class="flex justify-between items-center w-full max-w-[1280px] mx-auto px-margin py-sm">
-    <a class="text-headline-md font-headline-md font-bold text-primary" href="#" aria-label="JobAi — domovská stránka">
-      JobAi
+    <a href="#" aria-label="JobAI.cz — domovská stránka">
+      <img src="/logo.png" alt="JobAI.cz" class="h-10 w-auto">
     </a>
     <div class="hidden md:flex gap-margin items-center">
-      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="#funkce">Co chystáme</a>
-      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md" href="#jak-to-funguje">Jak to bude fungovat</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md font-medium" href="#funkce">Co chystáme</a>
+      <a class="text-on-surface-variant hover:text-primary transition-colors text-label-md font-label-md font-medium" href="#jak-to-funguje">Jak to bude fungovat</a>
     </div>
     <div class="flex gap-sm items-center">
-      <a class="bg-primary text-on-primary rounded-lg font-label-md text-label-md px-lg py-sm hover:opacity-90 hover:scale-[0.99] shadow-[0_4px_12px_rgba(104,76,182,0.25)] transition-all" href="#waitlist">
+      <a class="bg-primary text-on-primary rounded-lg font-label-md text-label-md font-semibold px-lg py-sm hover:bg-primary-dim hover:scale-[0.99] blue-glow transition-all" href="#waitlist">
         Přidat se do waitlistu
       </a>
     </div>
@@ -59,27 +83,24 @@
       <div class="grid grid-cols-1 lg:grid-cols-2 gap-xl items-center">
         <div class="z-10 relative">
 
-          <!-- Launching Soon Badge -->
-          <div class="inline-flex items-center gap-xs px-sm py-xs bg-primary/10 rounded-full mb-md border border-primary/20">
-            <span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">rocket_launch</span>
-            <span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">Spouštíme již brzy</span>
+          <!-- Badge -->
+          <div class="inline-flex items-center gap-xs px-sm py-xs bg-tertiary/10 rounded-full mb-md border border-tertiary/25">
+            <span class="material-symbols-outlined text-tertiary text-sm" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">rocket_launch</span>
+            <span class="text-label-sm font-label-sm text-tertiary font-semibold uppercase tracking-wider">Spouštíme již brzy</span>
           </div>
 
-          <h1 class="font-display-xl text-on-background mb-md font-semibold">
-            Revoluce v hledání práce
-            <br>
-            <span class="text-primary relative inline-block font-extrabold">přichází.<svg class="absolute w-full h-3 -bottom-1 left-0 text-primary-fixed-dim opacity-50" preserveAspectRatio="none" viewBox="0 0 100 10" aria-hidden="true"><path d="M0 5 Q 50 10 100 0" fill="none" stroke="currentColor" stroke-width="4"/></svg></span>
-            <br>
-            Získejte náskok.
+          <h1 class="font-display-xl text-on-background mb-md font-semibold text-4xl md:text-5xl leading-tight">
+            Najděte práci<br>
+            <span class="brand-gradient-text font-extrabold">chytřeji s&nbsp;AI.</span>
           </h1>
 
           <p class="text-body-lg font-body-lg text-on-surface-variant mb-lg max-w-lg">
-            Už žádné nekonečné hledání. JobAi je váš budoucí AI mentor, který za vás najde ideální pozice a připraví vás na úspěch.
-            <span class="font-bold text-on-surface">Přidejte se k dalším studentům na waitlistu.</span>
+            Moderní platforma, která využívá umělou inteligenci k propojení talentů s příležitostmi. JobAI.cz za vás najde ideální pozice a připraví vás na úspěch.
+            <span class="font-semibold text-on-surface">Přidejte se k prvním studentům na waitlistu.</span>
           </p>
 
           <!-- Waitlist Form -->
-          <div class="bg-surface-container-lowest p-base rounded-xl shadow-xl border border-outline-variant max-w-md" id="waitlist">
+          <div class="bg-white p-base rounded-xl shadow-lg border border-outline-variant max-w-md" id="waitlist">
             <form id="waitlist-form" class="flex flex-col sm:flex-row gap-xs p-xs" novalidate>
               <label for="waitlist-email" class="sr-only">Váš e-mail</label>
               <input
@@ -89,16 +110,15 @@
                 autocomplete="email"
                 required
                 placeholder="Tvůj e-mail"
-                class="flex-grow px-md py-sm rounded-lg border border-outline-variant/50 bg-surface-container-low text-body-md focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition-all"
+                class="flex-grow px-md py-sm rounded-lg border border-outline-variant/60 bg-surface-container-low text-body-md focus:ring-2 focus:ring-primary/30 focus:border-primary outline-none transition-all"
               >
               <button
                 type="submit"
-                class="bg-primary text-on-primary rounded-lg font-label-md text-label-md px-lg py-sm hover:-translate-y-1 hover:shadow-lg transition-all whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
+                class="bg-primary text-on-primary rounded-lg font-label-md text-label-md font-semibold px-lg py-sm hover:-translate-y-0.5 hover:shadow-lg transition-all whitespace-nowrap disabled:opacity-60 disabled:cursor-not-allowed"
               >
                 Chci včasný přístup
               </button>
             </form>
-            <!-- Form feedback message -->
             <div id="form-message" class="hidden px-xs pb-xs" role="alert" aria-live="polite"></div>
           </div>
 
@@ -119,14 +139,14 @@
               height="450"
             >
             <!-- Beta Tag -->
-            <div class="absolute top-md right-md bg-inverse-surface text-on-primary-fixed px-sm py-xs rounded-lg text-label-sm font-bold shadow-lg flex items-center gap-xs">
-              <span class="material-symbols-outlined text-sm" aria-hidden="true">stars</span>
+            <div class="absolute top-md right-md bg-inverse-surface text-white px-sm py-xs rounded-lg text-label-sm font-semibold shadow-lg flex items-center gap-xs">
+              <span class="material-symbols-outlined text-sm text-tertiary" aria-hidden="true">stars</span>
               BETA ACCESS ONLY
             </div>
-            <!-- Floating Match Score Card -->
+            <!-- Match Score Card -->
             <div class="absolute bottom-md left-md right-md glass-effect rounded-xl p-sm flex items-center gap-sm mx-md">
-              <div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container flex-shrink-0">
-                <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
+              <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center flex-shrink-0">
+                <span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">check_circle</span>
               </div>
               <div>
                 <p class="text-label-md font-label-md text-on-background font-bold">Match Score: 95%</p>
@@ -142,39 +162,40 @@
 
   <!-- Features Section -->
   <section class="bg-inverse-surface py-xl relative overflow-hidden" id="funkce" aria-labelledby="features-heading">
-    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-tertiary/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+    <div class="absolute bottom-0 left-0 w-[300px] h-[300px] bg-primary/10 rounded-full blur-[80px] translate-y-1/2 -translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
     <div class="max-w-[1280px] mx-auto px-margin relative z-10">
       <div class="text-center mb-xl">
-        <h2 id="features-heading" class="text-headline-lg font-headline-lg text-on-primary mb-sm">Co s JobAi získáte jako první</h2>
-        <p class="text-body-lg font-body-lg text-surface-variant max-w-2xl mx-auto">Připravujeme nástroje, které změní způsob, jakým studenti hledají své první pracovní zkušenosti.</p>
+        <h2 id="features-heading" class="text-headline-lg font-headline-lg text-white mb-sm">Co s JobAI.cz získáte jako první</h2>
+        <p class="text-body-lg font-body-lg text-white/60 max-w-2xl mx-auto">Připravujeme nástroje, které změní způsob, jakým studenti hledají své první pracovní zkušenosti.</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-3 gap-md">
 
         <!-- Feature Card 1 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
+        <div class="bg-white/5 border border-white/10 rounded-xl p-md hover:bg-white/10 transition-colors group">
           <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">search_insights</span>
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">search_insights</span>
           </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">Inteligentní vyhledávání</h3>
-          <p class="text-body-md font-body-md text-surface-variant">AI prohledá trh a vybere jen ty nabídky, které skutečně odpovídají vašemu oboru a dovednostem.</p>
+          <h3 class="text-headline-md font-headline-md text-white mb-xs">Inteligentní vyhledávání</h3>
+          <p class="text-body-md font-body-md text-white/60">AI prohledá trh a vybere jen ty nabídky, které skutečně odpovídají vašemu oboru a dovednostem.</p>
         </div>
 
         <!-- Feature Card 2 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
-          <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">mark_email_unread</span>
+        <div class="bg-white/5 border border-white/10 rounded-xl p-md hover:bg-white/10 transition-colors group">
+          <div class="w-12 h-12 rounded-lg bg-tertiary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
+            <span class="material-symbols-outlined text-tertiary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">mark_email_unread</span>
           </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">AI generátor dopisů</h3>
-          <p class="text-body-md font-body-md text-surface-variant">Konec prázdných šablon. AI vytvoří personalizovaný průvodní dopis, který zaujme recruitory.</p>
+          <h3 class="text-headline-md font-headline-md text-white mb-xs">AI generátor dopisů</h3>
+          <p class="text-body-md font-body-md text-white/60">Konec prázdných šablon. AI vytvoří personalizovaný průvodní dopis, který zaujme recruitory.</p>
         </div>
 
         <!-- Feature Card 3 -->
-        <div class="bg-surface-container-highest/5 border border-surface-variant/10 rounded-xl p-md hover:bg-surface-container-highest/10 transition-colors group">
+        <div class="bg-white/5 border border-white/10 rounded-xl p-md hover:bg-white/10 transition-colors group">
           <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center mb-md group-hover:scale-110 transition-transform">
-            <span class="material-symbols-outlined text-primary-fixed-dim" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">fact_check</span>
+            <span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">fact_check</span>
           </div>
-          <h3 class="text-headline-md font-headline-md text-on-primary mb-xs">Match Score 2.0</h3>
-          <p class="text-body-md font-body-md text-surface-variant">Okamžitě uvidíte, v čem vynikáte a na čem musíte zapracovat, abyste danou pozici získali.</p>
+          <h3 class="text-headline-md font-headline-md text-white mb-xs">Match Score 2.0</h3>
+          <p class="text-body-md font-body-md text-white/60">Okamžitě uvidíte, v čem vynikáte a na čem musíte zapracovat, abyste danou pozici získali.</p>
         </div>
 
       </div>
@@ -189,35 +210,35 @@
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-3 gap-xl relative">
-      <div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-outline-variant/30 -translate-y-1/2 -z-10" aria-hidden="true"></div>
+      <div class="hidden md:block absolute top-1/2 left-0 w-full h-[2px] bg-outline-variant/50 -translate-y-1/2 -z-10" aria-hidden="true"></div>
 
       <!-- Step 1 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">1</div>
+      <div class="flex flex-col items-center text-center bg-white rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
+        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">1</div>
         <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Vytvoření profilu</h3>
         <p class="text-body-md font-body-md text-on-surface-variant">Vložíte své zkušenosti a naše AI okamžitě identifikuje vaše silné stránky.</p>
       </div>
 
       <!-- Step 2 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">2</div>
+      <div class="flex flex-col items-center text-center bg-white rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
+        <div class="w-16 h-16 rounded-full bg-tertiary text-white flex items-center justify-center text-headline-md font-bold mb-md teal-glow" aria-hidden="true">2</div>
         <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Výběr z doporučení</h3>
         <p class="text-body-md font-body-md text-on-surface-variant">Budete dostávat jen ty nabídky, které mají prokazatelný smysl pro váš růst.</p>
       </div>
 
       <!-- Step 3 -->
-      <div class="flex flex-col items-center text-center bg-surface rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
-        <div class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">3</div>
+      <div class="flex flex-col items-center text-center bg-white rounded-2xl p-md border border-outline-variant/50 shadow-sm relative z-10">
+        <div class="w-16 h-16 rounded-full bg-primary text-white flex items-center justify-center text-headline-md font-bold mb-md shadow-lg" aria-hidden="true">3</div>
         <h3 class="text-headline-md font-headline-md text-on-background mb-xs">Snadná aplikace</h3>
         <p class="text-body-md font-body-md text-on-surface-variant">Jedním kliknutím odešlete perfektně vyladěnou přihlášku přímo do firem.</p>
       </div>
     </div>
 
     <!-- Bottom CTA -->
-    <div class="mt-xl text-center bg-primary-container/10 border border-primary/20 rounded-2xl p-lg max-w-3xl mx-auto">
+    <div class="mt-xl text-center bg-gradient-to-r from-primary/10 to-tertiary/10 border border-primary/20 rounded-2xl p-lg max-w-3xl mx-auto">
       <h3 class="text-headline-md font-headline-md text-on-background mb-sm">Nenechte si utéct včasný přístup</h3>
       <p class="text-body-md text-on-surface-variant mb-md">Prvních 500 registrovaných získá doživotní slevu na prémiové funkce.</p>
-      <a class="inline-flex items-center gap-xs bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md hover:scale-105 transition-all" href="#waitlist">
+      <a class="inline-flex items-center gap-xs bg-primary text-on-primary px-lg py-sm rounded-lg font-label-md font-semibold hover:scale-105 hover:bg-primary-dim transition-all blue-glow" href="#waitlist">
         Chci být mezi prvními
         <span class="material-symbols-outlined text-sm" aria-hidden="true">arrow_upward</span>
       </a>
@@ -227,11 +248,9 @@
 </main>
 
 <!-- Footer -->
-<footer class="w-full border-t border-outline-variant bg-surface-container-low">
+<footer class="w-full border-t border-outline-variant bg-white">
   <div class="flex flex-col md:flex-row justify-between items-center w-full max-w-[1280px] mx-auto px-margin py-lg gap-sm">
-    <div class="text-headline-sm font-headline-md font-bold text-primary">
-      JobAi
-    </div>
+    <img src="/logo.png" alt="JobAI.cz" class="h-8 w-auto">
     <nav aria-label="Patičková navigace">
       <ul class="flex flex-wrap gap-md justify-center list-none p-0 m-0">
         <li><a class="text-label-sm font-label-sm text-on-surface-variant hover:text-primary transition-all" href="#">O nás</a></li>
@@ -241,16 +260,14 @@
       </ul>
     </nav>
     <div class="text-label-sm font-label-sm text-on-surface-variant">
-      &copy; <span id="copyright-year"></span> JobAi. Spouštíme již brzy pro české studenty.
+      &copy; <span id="copyright-year"></span> JobAI.cz. Všechna práva vyhrazena.
     </div>
   </div>
 </footer>
 
 <script>
-  // Dynamic copyright year
   document.getElementById('copyright-year').textContent = new Date().getFullYear();
 
-  // Waitlist form with user feedback
   const form = document.getElementById('waitlist-form');
   const messageEl = document.getElementById('form-message');
   const submitBtn = form.querySelector('button[type="submit"]');
@@ -259,7 +276,7 @@
   function showMessage(text, isSuccess) {
     messageEl.textContent = text;
     messageEl.className = [
-      'px-xs pb-xs text-label-sm font-label-sm',
+      'px-xs pb-xs text-label-sm font-label-sm font-medium',
       isSuccess ? 'text-tertiary' : 'text-error'
     ].join(' ');
     messageEl.setAttribute('role', 'alert');
@@ -268,20 +285,14 @@
 
   form.addEventListener('submit', function (e) {
     e.preventDefault();
-
     const email = emailInput.value.trim();
-
     if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       showMessage('Zadejte prosím platnou e-mailovou adresu.', false);
       emailInput.focus();
       return;
     }
-
-    // Disable form during submission
     submitBtn.disabled = true;
     submitBtn.textContent = 'Odesílám…';
-
-    // Simulate submission (replace with real API call when ready)
     setTimeout(function () {
       showMessage('Výborně! Přidali jsme vás na waitlist. Brzy se ozveme.', true);
       emailInput.value = '';
@@ -289,7 +300,6 @@
     }, 900);
   });
 
-  // Clear message when user starts typing again
   emailInput.addEventListener('input', function () {
     messageEl.classList.add('hidden');
     if (submitBtn.textContent !== 'Odesláno ✓') {
